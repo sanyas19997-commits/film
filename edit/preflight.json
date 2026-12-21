@@ -1,0 +1,627 @@
+{
+ "revision": "6449a5c68da5d07b081cbe8033bba39283038943ce9a356ffade49f9caf909e9",
+ "frames": 25839,
+ "duration": 861.3,
+ "clipCount": 129,
+ "speechSeconds": 551.33533,
+ "voiceModel": "s3-pro",
+ "locations": 10,
+ "games": {
+  "guess": "Кого мы встретили?",
+  "find": "Найди букву",
+  "repeat": "Повторяй за мной",
+  "home": "Кто здесь живёт?",
+  "word": "Что начинается на эту букву?",
+  "recall": "Вспоминаем изученные буквы"
+ },
+ "options": [
+  {
+   "scene": 5,
+   "answer": "Б",
+   "position": 3
+  },
+  {
+   "scene": 10,
+   "answer": "Ё",
+   "position": 2
+  },
+  {
+   "scene": 16,
+   "answer": "Гриб",
+   "position": 2
+  },
+  {
+   "scene": 22,
+   "answer": "Л",
+   "position": 1
+  },
+  {
+   "scene": 23,
+   "answer": "Котик",
+   "position": 3
+  }
+ ],
+ "pauses": [
+  {
+   "scene": 2,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 2,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 3,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 3,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 4,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 5,
+   "role": "choose",
+   "seconds": 4.5
+  },
+  {
+   "scene": 6,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 7,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 8,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 8,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 9,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 10,
+   "role": "choose",
+   "seconds": 4.5
+  },
+  {
+   "scene": 11,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 12,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 12,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 13,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 14,
+   "role": "answer",
+   "seconds": 4.3
+  },
+  {
+   "scene": 15,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 15,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 16,
+   "role": "choose",
+   "seconds": 4.5
+  },
+  {
+   "scene": 17,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 18,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 19,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 20,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 21,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 21,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 22,
+   "role": "choose",
+   "seconds": 4.5
+  },
+  {
+   "scene": 23,
+   "role": "choose",
+   "seconds": 4.5
+  },
+  {
+   "scene": 24,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 25,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 26,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 27,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 28,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 29,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 29,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 30,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 31,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 32,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 33,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 35,
+   "role": "answer",
+   "seconds": 4.5
+  },
+  {
+   "scene": 36,
+   "role": "answer",
+   "seconds": 4.2
+  },
+  {
+   "scene": 37,
+   "role": "answer",
+   "seconds": 4.5
+  },
+  {
+   "scene": 38,
+   "role": "guess",
+   "seconds": 4.0
+  },
+  {
+   "scene": 38,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 40,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 41,
+   "role": "answer",
+   "seconds": 3.6
+  },
+  {
+   "scene": 42,
+   "role": "guess",
+   "seconds": 4.8
+  }
+ ],
+ "minSceneVoiceOverBedDb": 23.21,
+ "meanVoiceOverBedDb": 26.21,
+ "alignmentDifferences": [],
+ "lessons": [
+  {
+   "scene": 2,
+   "pair": "А а",
+   "object": "Аист",
+   "word": "АИСТ",
+   "name": "а",
+   "captionAt": 41.5133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 3,
+   "pair": "Б б",
+   "object": "Белочка",
+   "word": "БЕЛОЧКА",
+   "name": "бэ",
+   "captionAt": 68.2467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 4,
+   "pair": "В в",
+   "object": "Волк",
+   "word": "ВОЛК",
+   "name": "вэ",
+   "captionAt": 87.8533,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 6,
+   "pair": "Г г",
+   "object": "Гриб",
+   "word": "ГРИБ",
+   "name": "гэ",
+   "captionAt": 118.78,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 7,
+   "pair": "Д д",
+   "object": "Домик",
+   "word": "ДОМИК",
+   "name": "дэ",
+   "captionAt": 137.38,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 8,
+   "pair": "Е е",
+   "object": "Енот",
+   "word": "ЕНОТ",
+   "name": "е",
+   "captionAt": 162.8133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 9,
+   "pair": "Ё ё",
+   "object": "Ёжик",
+   "word": "ЁЖИК",
+   "name": "ё",
+   "captionAt": 182.4467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 11,
+   "pair": "Ж ж",
+   "object": "Жираф",
+   "word": "ЖИРАФ",
+   "name": "жэ",
+   "captionAt": 216.1467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 12,
+   "pair": "З з",
+   "object": "Зайчик",
+   "word": "ЗАЙЧИК",
+   "name": "зэ",
+   "captionAt": 241.7467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 13,
+   "pair": "И и",
+   "object": "Игрушка",
+   "word": "ИГРУШКА",
+   "name": "и",
+   "captionAt": 260.38,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 14,
+   "pair": "Й й",
+   "object": "Йогурт",
+   "word": "ЙОГУРТ",
+   "name": "и краткое",
+   "captionAt": 278.4133,
+   "repeatSeconds": 4.3
+  },
+  {
+   "scene": 15,
+   "pair": "К к",
+   "object": "Котик",
+   "word": "КОТИК",
+   "name": "ка",
+   "captionAt": 306.2467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 17,
+   "pair": "Л л",
+   "object": "Лиса",
+   "word": "ЛИСА",
+   "name": "эль",
+   "captionAt": 340.0467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 18,
+   "pair": "М м",
+   "object": "Мишка",
+   "word": "МИШКА",
+   "name": "эм",
+   "captionAt": 358.58,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 19,
+   "pair": "Н н",
+   "object": "Носорог",
+   "word": "НОСОРОГ",
+   "name": "эн",
+   "captionAt": 376.9467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 20,
+   "pair": "О о",
+   "object": "Облако",
+   "word": "ОБЛАКО",
+   "name": "о",
+   "captionAt": 393.9467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 21,
+   "pair": "П п",
+   "object": "Петушок",
+   "word": "ПЕТУШОК",
+   "name": "пэ",
+   "captionAt": 418.4467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 24,
+   "pair": "Р р",
+   "object": "Радуга",
+   "word": "РАДУГА",
+   "name": "эр",
+   "captionAt": 465.98,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 25,
+   "pair": "С с",
+   "object": "Солнышко",
+   "word": "СОЛНЫШКО",
+   "name": "эс",
+   "captionAt": 484.0133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 26,
+   "pair": "Т т",
+   "object": "Тигр",
+   "word": "ТИГР",
+   "name": "тэ",
+   "captionAt": 501.7133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 27,
+   "pair": "У у",
+   "object": "Улитка",
+   "word": "УЛИТКА",
+   "name": "у",
+   "captionAt": 520.9467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 28,
+   "pair": "Ф ф",
+   "object": "Фонарик",
+   "word": "ФОНАРИК",
+   "name": "эф",
+   "captionAt": 539.38,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 29,
+   "pair": "Х х",
+   "object": "Хомячок",
+   "word": "ХОМЯЧОК",
+   "name": "ха",
+   "captionAt": 564.8267,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 30,
+   "pair": "Ц ц",
+   "object": "Цыплёнок",
+   "word": "ЦЫПЛЁНОК",
+   "name": "цэ",
+   "captionAt": 581.2467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 31,
+   "pair": "Ч ч",
+   "object": "Черепаха",
+   "word": "ЧЕРЕПАХА",
+   "name": "че",
+   "captionAt": 601.4467,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 32,
+   "pair": "Ш ш",
+   "object": "Шарик",
+   "word": "ШАРИК",
+   "name": "ша",
+   "captionAt": 620.9133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 33,
+   "pair": "Щ щ",
+   "object": "Щётка",
+   "word": "ЩЁТКА",
+   "name": "ща",
+   "captionAt": 640.5133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 35,
+   "pair": "Ъ ъ",
+   "object": "Твёрдый знак",
+   "word": "СЪЕЛ",
+   "name": "твёрдый знак",
+   "captionAt": 680.98,
+   "repeatSeconds": 4.5
+  },
+  {
+   "scene": 36,
+   "pair": "Ы ы",
+   "object": "Сыр",
+   "word": "СЫР",
+   "name": "ы",
+   "captionAt": 705.2467,
+   "repeatSeconds": 4.2
+  },
+  {
+   "scene": 37,
+   "pair": "Ь ь",
+   "object": "Мягкий знак",
+   "word": "УГОЛЬ",
+   "name": "мягкий знак",
+   "captionAt": 728.4133,
+   "repeatSeconds": 4.5
+  },
+  {
+   "scene": 38,
+   "pair": "Э э",
+   "object": "Эхо",
+   "word": "ЭХО",
+   "name": "э",
+   "captionAt": 758.88,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 40,
+   "pair": "Ю ю",
+   "object": "Юла",
+   "word": "ЮЛА",
+   "name": "ю",
+   "captionAt": 790.3133,
+   "repeatSeconds": 3.6
+  },
+  {
+   "scene": 41,
+   "pair": "Я я",
+   "object": "Яблоко",
+   "word": "ЯБЛОКО",
+   "name": "я",
+   "captionAt": 809.6133,
+   "repeatSeconds": 3.6
+  }
+ ],
+ "scenes": [
+  "01_start.mp4",
+  "02_letter_01.mp4",
+  "03_letter_02.mp4",
+  "04_letter_03.mp4",
+  "05_find_b.mp4",
+  "06_letter_04.mp4",
+  "07_letter_05.mp4",
+  "08_letter_06.mp4",
+  "09_letter_07.mp4",
+  "10_find_yo.mp4",
+  "11_letter_08.mp4",
+  "12_letter_09.mp4",
+  "13_letter_10.mp4",
+  "14_letter_11.mp4",
+  "15_letter_12.mp4",
+  "16_word_g.mp4",
+  "17_letter_13.mp4",
+  "18_letter_14.mp4",
+  "19_letter_15.mp4",
+  "20_letter_16.mp4",
+  "21_letter_17.mp4",
+  "22_recall_l.mp4",
+  "23_recall_k.mp4",
+  "24_letter_18.mp4",
+  "25_letter_19.mp4",
+  "26_letter_20.mp4",
+  "27_letter_21.mp4",
+  "28_letter_22.mp4",
+  "29_letter_23.mp4",
+  "30_letter_24.mp4",
+  "31_letter_25.mp4",
+  "32_letter_26.mp4",
+  "33_letter_27.mp4",
+  "34_flight.mp4",
+  "35_letter_28.mp4",
+  "36_letter_29.mp4",
+  "37_letter_30.mp4",
+  "38_letter_31.mp4",
+  "39_return.mp4",
+  "40_letter_32.mp4",
+  "41_letter_33.mp4",
+  "42_celebrate.mp4"
+ ]
+}

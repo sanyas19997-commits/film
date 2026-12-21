@@ -1,0 +1,24 @@
+{
+ "trackClips": [
+  42,
+  129,
+  42,
+  42
+ ],
+ "frames": 25839,
+ "markers": 80,
+ "mediaFiles": 45,
+ "samples": 37983330,
+ "peakInt16": [
+  25886,
+  3777,
+  6563
+ ],
+ "matchPCM": true,
+ "trackHashes": {
+  "dialogue_44100.flac": "98ac7edfe5cadd3e8c2982f25a6658173520429e65a91c3df5b7e9e499700253",
+  "music_44100.flac": "46fa30c5c5f2ddfc6d8461a848d185b48c54aecb3423873760a87834ccdb7af4",
+  "effects_44100.flac": "e929573fd0a5f785a9102a36fcc736e568dcbd2cec0a5604c7891eecc90e6ea2"
+ },
+ "timeline": "ae16fc67cbb7f8671b800aac1a519c14b46b23539fd5f581e243791efa5740ce"
+}

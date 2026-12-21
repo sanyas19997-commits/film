@@ -1,0 +1,3 @@
+color = "pink"
+timeout = 300
+connectors = [{ name = "fish-audio", type = "fishAudio" }]

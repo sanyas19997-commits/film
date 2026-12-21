@@ -1,0 +1,42 @@
+0 start 0 1 1 0 833 0 -1 0 0 0 0 title 0.0 wave 3.5 breath 20.866667 point 9.0 invite 15.4 gate 21.2 walk 25.566667
+1 letter_01 1 2 11 833 824 0 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 5.5 discovery 9.5 breath 13.333333 reveal 13.746667 answer 20.066667 together 23.666667 spark 26.366667
+2 letter_02 2 2 2 1657 782 1 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 5.3 discovery 9.3 breath 12.6 reveal 13.013333 answer 18.633333 together 22.233333 spark 24.966667
+3 letter_03 3 2 2 2439 521 2 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.9 reveal 6.553333 answer 11.166667 together 14.766667 spark 16.266667
+4 find_b 0 2 2 2960 420 3 2 2 3 1 2 challenge 0.0 choose 4.633333 solution 9.133333 confirm 12.633333
+5 letter_04 4 3 3 3380 578 3 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.7 reveal 6.113333 answer 11.933333 together 15.533333 spark 18.166667
+6 letter_05 5 3 3 3958 543 4 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.033333 reveal 5.446667 answer 10.866667 together 14.466667 spark 17.0
+7 letter_06 6 4 4 4501 772 5 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 4.766667 discovery 8.766667 breath 12.366667 reveal 12.78 answer 18.4 together 22.0 spark 24.633333
+8 letter_07 7 4 4 5273 594 6 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.266667 reveal 6.68 answer 13.5 together 17.1 spark 18.7
+9 find_yo 0 4 4 5867 391 7 1 7 6 7 2 challenge 0.0 choose 3.666667 solution 8.166667 confirm 11.666667
+10 letter_08 8 4 4 6258 633 7 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 7.133333 reveal 7.546667 answer 13.566667 together 17.166667 spark 20.0
+11 letter_09 9 4 4 6891 742 8 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 4.3 discovery 8.3 breath 11.633333 reveal 12.046667 answer 17.333333 together 20.933333 spark 23.633333
+12 letter_10 10 5 5 7633 566 9 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.533333 reveal 5.946667 answer 11.633333 together 15.233333 spark 17.766667
+13 letter_11 11 5 5 8199 622 10 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 4.7 reveal 5.113333 answer 13.366667 together 17.666667 spark 19.633333
+14 letter_12 12 5 5 8821 754 11 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 3.966667 discovery 7.966667 breath 11.8 reveal 12.213333 answer 17.8 together 21.4 spark 24.033333
+15 word_g 0 5 5 9575 437 12 1 4 105 104 112 challenge 0.0 choose 5.8 solution 10.3 confirm 13.2
+16 letter_13 13 6 6 10012 558 12 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.9 reveal 6.313333 answer 11.4 together 15.0 spark 17.5
+17 letter_14 14 6 6 10570 560 13 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.833333 reveal 6.246667 answer 11.633333 together 15.233333 spark 17.566667
+18 letter_15 15 6 6 11130 507 14 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.533333 reveal 5.946667 answer 10.6 together 14.2 spark 15.8
+19 letter_16 16 6 6 11637 577 15 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.633333 reveal 6.046667 answer 11.933333 together 15.533333 spark 18.133333
+20 letter_17 17 6 6 12214 715 16 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 3.033333 discovery 7.033333 breath 10.9 reveal 11.313333 answer 16.6 together 20.2 spark 22.733333
+21 recall_l 0 7 12 12929 435 17 0 13 13 14 12 challenge 0.0 choose 5.5 solution 10.0 confirm 13.133333
+22 recall_k 0 7 12 13364 412 17 2 12 106 109 112 challenge 0.0 choose 3.2 solution 7.7 confirm 12.366667
+23 letter_18 18 7 7 13776 582 17 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.366667 reveal 6.78 answer 12.066667 together 15.666667 spark 18.3
+24 letter_19 19 7 7 14358 509 18 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.0 reveal 5.413333 answer 10.6 together 14.2 spark 15.866667
+25 letter_20 20 7 7 14867 581 19 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.733333 reveal 6.146667 answer 12.066667 together 15.666667 spark 18.266667
+26 letter_21 21 7 7 15448 562 20 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.6 reveal 6.013333 answer 11.5 together 15.1 spark 17.633333
+27 letter_22 22 8 8 16010 553 21 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.3 reveal 5.713333 answer 11.2 together 14.8 spark 17.333333
+28 letter_23 23 8 8 16563 714 22 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 5.2 discovery 9.2 breath 12.233333 reveal 12.726667 answer 17.333333 together 20.933333 spark 22.7
+29 letter_24 24 8 13 17277 564 23 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 4.933333 reveal 5.346667 answer 11.166667 together 14.766667 spark 17.7
+30 letter_25 25 8 13 17841 596 24 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.333333 reveal 6.746667 answer 12.366667 together 15.966667 spark 18.766667
+31 letter_26 26 8 13 18437 572 25 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.933333 reveal 6.346667 answer 11.766667 together 15.366667 spark 17.966667
+32 letter_27 27 8 13 19009 555 26 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.466667 reveal 6.88 answer 12.2 together 15.8 spark 17.4
+33 flight 0 9 14 19564 617 27 -1 0 0 0 0 board 0.0 rise 4.066667 look 7.266667 pan 11.033333 land 14.033333 settle 18.566667
+34 letter_28 28 9 9 20181 774 27 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 7.866667 reveal 8.28 answer 17.6 together 22.1 spark 24.7
+35 letter_29 29 9 9 20955 648 28 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.333333 reveal 6.746667 answer 13.566667 together 17.766667 spark 20.5
+36 letter_30 30 9 9 21603 805 29 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 7.9 reveal 8.313333 answer 18.2 together 22.7 spark 25.733333
+37 letter_31 31 9 9 22408 734 30 -1 0 0 0 0 approach 0.0 ask 1.166667 guess 3.366667 discovery 7.366667 breath 11.533333 reveal 11.946667 answer 18.3 together 21.9 spark 23.366667
+38 return 0 9 14 23142 374 31 -1 0 0 0 0 board 0.0 rise 4.466667 pan 7.166667 settle 10.366667
+39 letter_32 32 10 10 23516 594 31 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 6.033333 reveal 6.446667 answer 12.466667 together 16.066667 spark 18.7
+40 letter_33 33 10 10 24110 644 32 -1 0 0 0 0 approach 0.0 discovery 1.166667 breath 5.533333 reveal 5.946667 answer 13.366667 together 16.966667 spark 20.366667
+41 celebrate 0 10 10 24754 1085 33 -1 0 0 0 0 light 0.0 cheer 4.4 breath 25.3 ask 11.233333 guess 15.0 smile 19.8 wave 25.633333 goodbye 29.966667

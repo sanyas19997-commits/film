@@ -1,0 +1,19 @@
+{
+ "get": {
+  "summary":"Скачать проверенный фильм, архив с исходниками или получить список готовых файлов",
+  "description":"Без file возвращает JSON с именами, ссылками, размерами и SHA-256. Поддерживает одиночные запросы Range в байтах.",
+  "parameters":[
+   {"name":"file","in":"query","schema":{"type":"string","enum":["volshebny_alphabet_forest.mp4","volshebny_les_alphabet_project.zip"]}},
+   {"name":"Range","in":"header","schema":{"type":"string"}}
+  ],
+  "responses":{
+   "200":{"description":"Готовый файл либо список доступных результатов","content":{"video/mp4":{"schema":{"type":"string","format":"binary"}},"application/zip":{"schema":{"type":"string","format":"binary"}},"application/json":{"schema":{"type":"object"}}}},
+   "206":{"description":"Запрошенные байты"},"400":{"description":"Некорректные параметры"},"404":{"description":"Файл не найден или не проверен"},"416":{"description":"Диапазон не существует"}
+  }
+ },
+ "head":{
+  "summary":"Проверить доступность и размер результата без скачивания",
+  "parameters":[{"name":"file","in":"query","schema":{"type":"string","enum":["volshebny_alphabet_forest.mp4","volshebny_les_alphabet_project.zip"]}}],
+  "responses":{"200":{"description":"Заголовки ответа"},"400":{"description":"Некорректные параметры"},"404":{"description":"Файл не найден или не проверен"}}
+ }
+}

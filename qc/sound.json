@@ -1,0 +1,1083 @@
+{
+ "sha256": "aa510377b9a9af3a1456fe68397aefeea9062b727541dc46eb17c13b157bf396",
+ "decodedSamplesPerChannel": 37983330,
+ "checkedRecordings": 129,
+ "pauseCount": 47,
+ "subtitleCount": 129,
+ "minMixCorrelation": 0.999759,
+ "minVoiceCorrelation": 0.995804,
+ "aacPeakDbfs": -1.95,
+ "aacRmsDbfs": -22.14,
+ "clippedSamples": 0,
+ "paddingSamples": 926,
+ "stems": {
+  "music": {
+   "samplesPerChannel": 18991665,
+   "sha256": "52da4c3acf60ed5359e56959a1e8d0defce4a74da148d43e736eb4724d21e3f3"
+  },
+  "effects": {
+   "samplesPerChannel": 18991665,
+   "sha256": "66eaae826565dae91ca011478669dcda6ccde48bfa43c609c11a9beec7c02700"
+  }
+ },
+ "segments": [
+  {
+   "clip": "start_wave",
+   "mixCorrelation": 0.999872,
+   "wavCorrelation": 0.998254,
+   "rms": 0.097879
+  },
+  {
+   "clip": "start_point",
+   "mixCorrelation": 0.999903,
+   "wavCorrelation": 0.998193,
+   "rms": 0.09777
+  },
+  {
+   "clip": "start_invite",
+   "mixCorrelation": 0.999898,
+   "wavCorrelation": 0.998269,
+   "rms": 0.097741
+  },
+  {
+   "clip": "start_gate",
+   "mixCorrelation": 0.999959,
+   "wavCorrelation": 0.998307,
+   "rms": 0.098008
+  },
+  {
+   "clip": "letter_01_ask",
+   "mixCorrelation": 0.999882,
+   "wavCorrelation": 0.997797,
+   "rms": 0.093094
+  },
+  {
+   "clip": "letter_01_discovery",
+   "mixCorrelation": 0.999951,
+   "wavCorrelation": 0.998153,
+   "rms": 0.097956
+  },
+  {
+   "clip": "letter_01_reveal",
+   "mixCorrelation": 0.999919,
+   "wavCorrelation": 0.997748,
+   "rms": 0.097967
+  },
+  {
+   "clip": "letter_01_together",
+   "mixCorrelation": 0.999952,
+   "wavCorrelation": 0.997968,
+   "rms": 0.097784
+  },
+  {
+   "clip": "letter_02_ask",
+   "mixCorrelation": 0.999971,
+   "wavCorrelation": 0.997941,
+   "rms": 0.097829
+  },
+  {
+   "clip": "letter_02_discovery",
+   "mixCorrelation": 0.999907,
+   "wavCorrelation": 0.998373,
+   "rms": 0.097644
+  },
+  {
+   "clip": "letter_02_reveal",
+   "mixCorrelation": 0.999902,
+   "wavCorrelation": 0.997742,
+   "rms": 0.086802
+  },
+  {
+   "clip": "letter_02_together",
+   "mixCorrelation": 0.999933,
+   "wavCorrelation": 0.998019,
+   "rms": 0.097914
+  },
+  {
+   "clip": "letter_03_discovery",
+   "mixCorrelation": 0.999965,
+   "wavCorrelation": 0.997943,
+   "rms": 0.097804
+  },
+  {
+   "clip": "letter_03_reveal",
+   "mixCorrelation": 0.999949,
+   "wavCorrelation": 0.998075,
+   "rms": 0.097837
+  },
+  {
+   "clip": "letter_03_together",
+   "mixCorrelation": 0.999968,
+   "wavCorrelation": 0.998357,
+   "rms": 0.097877
+  },
+  {
+   "clip": "find_b_challenge",
+   "mixCorrelation": 0.999968,
+   "wavCorrelation": 0.99819,
+   "rms": 0.097767
+  },
+  {
+   "clip": "find_b_solution",
+   "mixCorrelation": 0.999949,
+   "wavCorrelation": 0.997458,
+   "rms": 0.097763
+  },
+  {
+   "clip": "letter_04_discovery",
+   "mixCorrelation": 0.999956,
+   "wavCorrelation": 0.99832,
+   "rms": 0.097836
+  },
+  {
+   "clip": "letter_04_reveal",
+   "mixCorrelation": 0.999897,
+   "wavCorrelation": 0.998132,
+   "rms": 0.097997
+  },
+  {
+   "clip": "letter_04_together",
+   "mixCorrelation": 0.999951,
+   "wavCorrelation": 0.998186,
+   "rms": 0.097982
+  },
+  {
+   "clip": "letter_05_discovery",
+   "mixCorrelation": 0.999965,
+   "wavCorrelation": 0.998116,
+   "rms": 0.098156
+  },
+  {
+   "clip": "letter_05_reveal",
+   "mixCorrelation": 0.99995,
+   "wavCorrelation": 0.997608,
+   "rms": 0.089769
+  },
+  {
+   "clip": "letter_05_together",
+   "mixCorrelation": 0.999944,
+   "wavCorrelation": 0.998332,
+   "rms": 0.097969
+  },
+  {
+   "clip": "letter_06_ask",
+   "mixCorrelation": 0.999934,
+   "wavCorrelation": 0.996713,
+   "rms": 0.097916
+  },
+  {
+   "clip": "letter_06_discovery",
+   "mixCorrelation": 0.999944,
+   "wavCorrelation": 0.997041,
+   "rms": 0.097749
+  },
+  {
+   "clip": "letter_06_reveal",
+   "mixCorrelation": 0.999914,
+   "wavCorrelation": 0.995804,
+   "rms": 0.084219
+  },
+  {
+   "clip": "letter_06_together",
+   "mixCorrelation": 0.99989,
+   "wavCorrelation": 0.997008,
+   "rms": 0.098109
+  },
+  {
+   "clip": "letter_07_discovery",
+   "mixCorrelation": 0.999932,
+   "wavCorrelation": 0.996169,
+   "rms": 0.098318
+  },
+  {
+   "clip": "letter_07_reveal",
+   "mixCorrelation": 0.999912,
+   "wavCorrelation": 0.996773,
+   "rms": 0.098061
+  },
+  {
+   "clip": "letter_07_together",
+   "mixCorrelation": 0.999953,
+   "wavCorrelation": 0.996987,
+   "rms": 0.097848
+  },
+  {
+   "clip": "find_yo_challenge",
+   "mixCorrelation": 0.999933,
+   "wavCorrelation": 0.995981,
+   "rms": 0.098388
+  },
+  {
+   "clip": "find_yo_solution",
+   "mixCorrelation": 0.999937,
+   "wavCorrelation": 0.995929,
+   "rms": 0.097942
+  },
+  {
+   "clip": "letter_08_discovery",
+   "mixCorrelation": 0.999939,
+   "wavCorrelation": 0.996686,
+   "rms": 0.098058
+  },
+  {
+   "clip": "letter_08_reveal",
+   "mixCorrelation": 0.999897,
+   "wavCorrelation": 0.996724,
+   "rms": 0.098051
+  },
+  {
+   "clip": "letter_08_together",
+   "mixCorrelation": 0.999863,
+   "wavCorrelation": 0.996494,
+   "rms": 0.097746
+  },
+  {
+   "clip": "letter_09_ask",
+   "mixCorrelation": 0.999901,
+   "wavCorrelation": 0.996457,
+   "rms": 0.098093
+  },
+  {
+   "clip": "letter_09_discovery",
+   "mixCorrelation": 0.999892,
+   "wavCorrelation": 0.996915,
+   "rms": 0.098011
+  },
+  {
+   "clip": "letter_09_reveal",
+   "mixCorrelation": 0.999877,
+   "wavCorrelation": 0.996635,
+   "rms": 0.097447
+  },
+  {
+   "clip": "letter_09_together",
+   "mixCorrelation": 0.999804,
+   "wavCorrelation": 0.995836,
+   "rms": 0.084169
+  },
+  {
+   "clip": "letter_10_discovery",
+   "mixCorrelation": 0.999887,
+   "wavCorrelation": 0.996586,
+   "rms": 0.098085
+  },
+  {
+   "clip": "letter_10_reveal",
+   "mixCorrelation": 0.999921,
+   "wavCorrelation": 0.997632,
+   "rms": 0.097923
+  },
+  {
+   "clip": "letter_10_together",
+   "mixCorrelation": 0.99995,
+   "wavCorrelation": 0.997549,
+   "rms": 0.09794
+  },
+  {
+   "clip": "letter_11_discovery",
+   "mixCorrelation": 0.999899,
+   "wavCorrelation": 0.997142,
+   "rms": 0.098126
+  },
+  {
+   "clip": "letter_11_reveal",
+   "mixCorrelation": 0.999935,
+   "wavCorrelation": 0.997906,
+   "rms": 0.097928
+  },
+  {
+   "clip": "letter_11_together",
+   "mixCorrelation": 0.999943,
+   "wavCorrelation": 0.997397,
+   "rms": 0.097328
+  },
+  {
+   "clip": "letter_12_ask",
+   "mixCorrelation": 0.999928,
+   "wavCorrelation": 0.997354,
+   "rms": 0.097812
+  },
+  {
+   "clip": "letter_12_discovery",
+   "mixCorrelation": 0.999947,
+   "wavCorrelation": 0.997843,
+   "rms": 0.097966
+  },
+  {
+   "clip": "letter_12_reveal",
+   "mixCorrelation": 0.999948,
+   "wavCorrelation": 0.997791,
+   "rms": 0.097854
+  },
+  {
+   "clip": "letter_12_together",
+   "mixCorrelation": 0.999927,
+   "wavCorrelation": 0.997764,
+   "rms": 0.097967
+  },
+  {
+   "clip": "word_g_challenge",
+   "mixCorrelation": 0.999946,
+   "wavCorrelation": 0.997538,
+   "rms": 0.098032
+  },
+  {
+   "clip": "word_g_solution",
+   "mixCorrelation": 0.999933,
+   "wavCorrelation": 0.996905,
+   "rms": 0.097823
+  },
+  {
+   "clip": "letter_13_discovery",
+   "mixCorrelation": 0.999955,
+   "wavCorrelation": 0.998105,
+   "rms": 0.097798
+  },
+  {
+   "clip": "letter_13_reveal",
+   "mixCorrelation": 0.999958,
+   "wavCorrelation": 0.997997,
+   "rms": 0.097889
+  },
+  {
+   "clip": "letter_13_together",
+   "mixCorrelation": 0.999958,
+   "wavCorrelation": 0.998328,
+   "rms": 0.097549
+  },
+  {
+   "clip": "letter_14_discovery",
+   "mixCorrelation": 0.999955,
+   "wavCorrelation": 0.998181,
+   "rms": 0.097968
+  },
+  {
+   "clip": "letter_14_reveal",
+   "mixCorrelation": 0.999967,
+   "wavCorrelation": 0.998254,
+   "rms": 0.097845
+  },
+  {
+   "clip": "letter_14_together",
+   "mixCorrelation": 0.99994,
+   "wavCorrelation": 0.997673,
+   "rms": 0.097996
+  },
+  {
+   "clip": "letter_15_discovery",
+   "mixCorrelation": 0.999971,
+   "wavCorrelation": 0.998192,
+   "rms": 0.097972
+  },
+  {
+   "clip": "letter_15_reveal",
+   "mixCorrelation": 0.999956,
+   "wavCorrelation": 0.998262,
+   "rms": 0.097716
+  },
+  {
+   "clip": "letter_15_together",
+   "mixCorrelation": 0.999961,
+   "wavCorrelation": 0.997948,
+   "rms": 0.09799
+  },
+  {
+   "clip": "letter_16_discovery",
+   "mixCorrelation": 0.999931,
+   "wavCorrelation": 0.998241,
+   "rms": 0.097872
+  },
+  {
+   "clip": "letter_16_reveal",
+   "mixCorrelation": 0.999976,
+   "wavCorrelation": 0.998288,
+   "rms": 0.09789
+  },
+  {
+   "clip": "letter_16_together",
+   "mixCorrelation": 0.999968,
+   "wavCorrelation": 0.998093,
+   "rms": 0.09776
+  },
+  {
+   "clip": "letter_17_ask",
+   "mixCorrelation": 0.999913,
+   "wavCorrelation": 0.997925,
+   "rms": 0.097456
+  },
+  {
+   "clip": "letter_17_discovery",
+   "mixCorrelation": 0.999955,
+   "wavCorrelation": 0.998069,
+   "rms": 0.098103
+  },
+  {
+   "clip": "letter_17_reveal",
+   "mixCorrelation": 0.999947,
+   "wavCorrelation": 0.997746,
+   "rms": 0.086789
+  },
+  {
+   "clip": "letter_17_together",
+   "mixCorrelation": 0.999914,
+   "wavCorrelation": 0.998212,
+   "rms": 0.097935
+  },
+  {
+   "clip": "recall_l_challenge",
+   "mixCorrelation": 0.999938,
+   "wavCorrelation": 0.998351,
+   "rms": 0.097862
+  },
+  {
+   "clip": "recall_l_solution",
+   "mixCorrelation": 0.999925,
+   "wavCorrelation": 0.997506,
+   "rms": 0.097833
+  },
+  {
+   "clip": "recall_k_challenge",
+   "mixCorrelation": 0.999949,
+   "wavCorrelation": 0.998167,
+   "rms": 0.097636
+  },
+  {
+   "clip": "recall_k_solution",
+   "mixCorrelation": 0.999924,
+   "wavCorrelation": 0.997726,
+   "rms": 0.097536
+  },
+  {
+   "clip": "letter_18_discovery",
+   "mixCorrelation": 0.999943,
+   "wavCorrelation": 0.998041,
+   "rms": 0.098173
+  },
+  {
+   "clip": "letter_18_reveal",
+   "mixCorrelation": 0.999926,
+   "wavCorrelation": 0.998196,
+   "rms": 0.097784
+  },
+  {
+   "clip": "letter_18_together",
+   "mixCorrelation": 0.999915,
+   "wavCorrelation": 0.997687,
+   "rms": 0.097942
+  },
+  {
+   "clip": "letter_19_discovery",
+   "mixCorrelation": 0.999954,
+   "wavCorrelation": 0.998207,
+   "rms": 0.097914
+  },
+  {
+   "clip": "letter_19_reveal",
+   "mixCorrelation": 0.999938,
+   "wavCorrelation": 0.998187,
+   "rms": 0.097791
+  },
+  {
+   "clip": "letter_19_together",
+   "mixCorrelation": 0.999933,
+   "wavCorrelation": 0.998271,
+   "rms": 0.097316
+  },
+  {
+   "clip": "letter_20_discovery",
+   "mixCorrelation": 0.999964,
+   "wavCorrelation": 0.998312,
+   "rms": 0.098038
+  },
+  {
+   "clip": "letter_20_reveal",
+   "mixCorrelation": 0.999946,
+   "wavCorrelation": 0.997996,
+   "rms": 0.097997
+  },
+  {
+   "clip": "letter_20_together",
+   "mixCorrelation": 0.999933,
+   "wavCorrelation": 0.998363,
+   "rms": 0.097669
+  },
+  {
+   "clip": "letter_21_discovery",
+   "mixCorrelation": 0.99994,
+   "wavCorrelation": 0.998305,
+   "rms": 0.097774
+  },
+  {
+   "clip": "letter_21_reveal",
+   "mixCorrelation": 0.999978,
+   "wavCorrelation": 0.998197,
+   "rms": 0.097947
+  },
+  {
+   "clip": "letter_21_together",
+   "mixCorrelation": 0.999979,
+   "wavCorrelation": 0.998319,
+   "rms": 0.098178
+  },
+  {
+   "clip": "letter_22_discovery",
+   "mixCorrelation": 0.999759,
+   "wavCorrelation": 0.998051,
+   "rms": 0.097813
+  },
+  {
+   "clip": "letter_22_reveal",
+   "mixCorrelation": 0.999968,
+   "wavCorrelation": 0.998117,
+   "rms": 0.09799
+  },
+  {
+   "clip": "letter_22_together",
+   "mixCorrelation": 0.999902,
+   "wavCorrelation": 0.99771,
+   "rms": 0.098217
+  },
+  {
+   "clip": "letter_23_ask",
+   "mixCorrelation": 0.999966,
+   "wavCorrelation": 0.998377,
+   "rms": 0.097873
+  },
+  {
+   "clip": "letter_23_discovery",
+   "mixCorrelation": 0.999954,
+   "wavCorrelation": 0.998345,
+   "rms": 0.097796
+  },
+  {
+   "clip": "letter_23_reveal",
+   "mixCorrelation": 0.999949,
+   "wavCorrelation": 0.997961,
+   "rms": 0.097966
+  },
+  {
+   "clip": "letter_23_together",
+   "mixCorrelation": 0.999958,
+   "wavCorrelation": 0.997955,
+   "rms": 0.095458
+  },
+  {
+   "clip": "letter_24_discovery",
+   "mixCorrelation": 0.99993,
+   "wavCorrelation": 0.998155,
+   "rms": 0.098016
+  },
+  {
+   "clip": "letter_24_reveal",
+   "mixCorrelation": 0.999951,
+   "wavCorrelation": 0.998262,
+   "rms": 0.097959
+  },
+  {
+   "clip": "letter_24_together",
+   "mixCorrelation": 0.999914,
+   "wavCorrelation": 0.997598,
+   "rms": 0.097962
+  },
+  {
+   "clip": "letter_25_discovery",
+   "mixCorrelation": 0.999961,
+   "wavCorrelation": 0.998402,
+   "rms": 0.097897
+  },
+  {
+   "clip": "letter_25_reveal",
+   "mixCorrelation": 0.999911,
+   "wavCorrelation": 0.997732,
+   "rms": 0.097986
+  },
+  {
+   "clip": "letter_25_together",
+   "mixCorrelation": 0.999919,
+   "wavCorrelation": 0.998144,
+   "rms": 0.097577
+  },
+  {
+   "clip": "letter_26_discovery",
+   "mixCorrelation": 0.999914,
+   "wavCorrelation": 0.99813,
+   "rms": 0.097912
+  },
+  {
+   "clip": "letter_26_reveal",
+   "mixCorrelation": 0.999918,
+   "wavCorrelation": 0.998116,
+   "rms": 0.09802
+  },
+  {
+   "clip": "letter_26_together",
+   "mixCorrelation": 0.999917,
+   "wavCorrelation": 0.997736,
+   "rms": 0.097735
+  },
+  {
+   "clip": "letter_27_discovery",
+   "mixCorrelation": 0.999876,
+   "wavCorrelation": 0.998276,
+   "rms": 0.098013
+  },
+  {
+   "clip": "letter_27_reveal",
+   "mixCorrelation": 0.999924,
+   "wavCorrelation": 0.998116,
+   "rms": 0.098056
+  },
+  {
+   "clip": "letter_27_together",
+   "mixCorrelation": 0.999879,
+   "wavCorrelation": 0.997948,
+   "rms": 0.097859
+  },
+  {
+   "clip": "flight_board",
+   "mixCorrelation": 0.999955,
+   "wavCorrelation": 0.996977,
+   "rms": 0.098082
+  },
+  {
+   "clip": "flight_look",
+   "mixCorrelation": 0.999955,
+   "wavCorrelation": 0.997826,
+   "rms": 0.097985
+  },
+  {
+   "clip": "flight_land",
+   "mixCorrelation": 0.999895,
+   "wavCorrelation": 0.996857,
+   "rms": 0.09769
+  },
+  {
+   "clip": "letter_28_discovery",
+   "mixCorrelation": 0.99995,
+   "wavCorrelation": 0.997944,
+   "rms": 0.091088
+  },
+  {
+   "clip": "letter_28_reveal",
+   "mixCorrelation": 0.999961,
+   "wavCorrelation": 0.998111,
+   "rms": 0.090958
+  },
+  {
+   "clip": "letter_28_together",
+   "mixCorrelation": 0.999959,
+   "wavCorrelation": 0.998045,
+   "rms": 0.097668
+  },
+  {
+   "clip": "letter_29_discovery",
+   "mixCorrelation": 0.999974,
+   "wavCorrelation": 0.998442,
+   "rms": 0.097971
+  },
+  {
+   "clip": "letter_29_reveal",
+   "mixCorrelation": 0.999982,
+   "wavCorrelation": 0.998337,
+   "rms": 0.098003
+  },
+  {
+   "clip": "letter_29_together",
+   "mixCorrelation": 0.999938,
+   "wavCorrelation": 0.998239,
+   "rms": 0.097979
+  },
+  {
+   "clip": "letter_30_discovery",
+   "mixCorrelation": 0.999971,
+   "wavCorrelation": 0.998469,
+   "rms": 0.09803
+  },
+  {
+   "clip": "letter_30_reveal",
+   "mixCorrelation": 0.999925,
+   "wavCorrelation": 0.998223,
+   "rms": 0.097927
+  },
+  {
+   "clip": "letter_30_together",
+   "mixCorrelation": 0.999958,
+   "wavCorrelation": 0.998032,
+   "rms": 0.097784
+  },
+  {
+   "clip": "letter_31_ask",
+   "mixCorrelation": 0.999961,
+   "wavCorrelation": 0.998373,
+   "rms": 0.097548
+  },
+  {
+   "clip": "letter_31_discovery",
+   "mixCorrelation": 0.999964,
+   "wavCorrelation": 0.998402,
+   "rms": 0.097932
+  },
+  {
+   "clip": "letter_31_reveal",
+   "mixCorrelation": 0.99994,
+   "wavCorrelation": 0.998277,
+   "rms": 0.097973
+  },
+  {
+   "clip": "letter_31_together",
+   "mixCorrelation": 0.999932,
+   "wavCorrelation": 0.997882,
+   "rms": 0.097253
+  },
+  {
+   "clip": "return_board",
+   "mixCorrelation": 0.999925,
+   "wavCorrelation": 0.996794,
+   "rms": 0.097944
+  },
+  {
+   "clip": "letter_32_discovery",
+   "mixCorrelation": 0.999926,
+   "wavCorrelation": 0.997499,
+   "rms": 0.097981
+  },
+  {
+   "clip": "letter_32_reveal",
+   "mixCorrelation": 0.999953,
+   "wavCorrelation": 0.998206,
+   "rms": 0.097967
+  },
+  {
+   "clip": "letter_32_together",
+   "mixCorrelation": 0.999934,
+   "wavCorrelation": 0.998304,
+   "rms": 0.097891
+  },
+  {
+   "clip": "letter_33_discovery",
+   "mixCorrelation": 0.999946,
+   "wavCorrelation": 0.998303,
+   "rms": 0.097931
+  },
+  {
+   "clip": "letter_33_reveal",
+   "mixCorrelation": 0.999941,
+   "wavCorrelation": 0.998089,
+   "rms": 0.097828
+  },
+  {
+   "clip": "letter_33_together",
+   "mixCorrelation": 0.999905,
+   "wavCorrelation": 0.997798,
+   "rms": 0.09139
+  },
+  {
+   "clip": "celebrate_cheer",
+   "mixCorrelation": 0.999951,
+   "wavCorrelation": 0.997856,
+   "rms": 0.097906
+  },
+  {
+   "clip": "celebrate_ask",
+   "mixCorrelation": 0.999947,
+   "wavCorrelation": 0.998087,
+   "rms": 0.098017
+  },
+  {
+   "clip": "celebrate_smile",
+   "mixCorrelation": 0.999957,
+   "wavCorrelation": 0.997911,
+   "rms": 0.097843
+  },
+  {
+   "clip": "celebrate_wave",
+   "mixCorrelation": 0.999951,
+   "wavCorrelation": 0.997991,
+   "rms": 0.097833
+  }
+ ],
+ "pauses": [
+  {
+   "scene": "letter_01",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.0076
+  },
+  {
+   "scene": "letter_01",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.007086
+  },
+  {
+   "scene": "letter_02",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.00812
+  },
+  {
+   "scene": "letter_02",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006097
+  },
+  {
+   "scene": "letter_03",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006684
+  },
+  {
+   "scene": "find_b",
+   "role": "choose",
+   "frames": 135,
+   "rms": 0.00652
+  },
+  {
+   "scene": "letter_04",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006933
+  },
+  {
+   "scene": "letter_05",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006621
+  },
+  {
+   "scene": "letter_06",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.009795
+  },
+  {
+   "scene": "letter_06",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.008668
+  },
+  {
+   "scene": "letter_07",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.008096
+  },
+  {
+   "scene": "find_yo",
+   "role": "choose",
+   "frames": 135,
+   "rms": 0.009038
+  },
+  {
+   "scene": "letter_08",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.008462
+  },
+  {
+   "scene": "letter_09",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.008628
+  },
+  {
+   "scene": "letter_09",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.008186
+  },
+  {
+   "scene": "letter_10",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.007116
+  },
+  {
+   "scene": "letter_11",
+   "role": "answer",
+   "frames": 129,
+   "rms": 0.007494
+  },
+  {
+   "scene": "letter_12",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.009552
+  },
+  {
+   "scene": "letter_12",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.007288
+  },
+  {
+   "scene": "word_g",
+   "role": "choose",
+   "frames": 135,
+   "rms": 0.007544
+  },
+  {
+   "scene": "letter_13",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.007028
+  },
+  {
+   "scene": "letter_14",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006675
+  },
+  {
+   "scene": "letter_15",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006335
+  },
+  {
+   "scene": "letter_16",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006844
+  },
+  {
+   "scene": "letter_17",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.009018
+  },
+  {
+   "scene": "letter_17",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006862
+  },
+  {
+   "scene": "recall_l",
+   "role": "choose",
+   "frames": 135,
+   "rms": 0.006613
+  },
+  {
+   "scene": "recall_k",
+   "role": "choose",
+   "frames": 135,
+   "rms": 0.006717
+  },
+  {
+   "scene": "letter_18",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006983
+  },
+  {
+   "scene": "letter_19",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006986
+  },
+  {
+   "scene": "letter_20",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006525
+  },
+  {
+   "scene": "letter_21",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006627
+  },
+  {
+   "scene": "letter_22",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.007079
+  },
+  {
+   "scene": "letter_23",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.007554
+  },
+  {
+   "scene": "letter_23",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006581
+  },
+  {
+   "scene": "letter_24",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006681
+  },
+  {
+   "scene": "letter_25",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006729
+  },
+  {
+   "scene": "letter_26",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006669
+  },
+  {
+   "scene": "letter_27",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006556
+  },
+  {
+   "scene": "letter_28",
+   "role": "answer",
+   "frames": 135,
+   "rms": 0.006872
+  },
+  {
+   "scene": "letter_29",
+   "role": "answer",
+   "frames": 126,
+   "rms": 0.006563
+  },
+  {
+   "scene": "letter_30",
+   "role": "answer",
+   "frames": 135,
+   "rms": 0.006474
+  },
+  {
+   "scene": "letter_31",
+   "role": "guess",
+   "frames": 120,
+   "rms": 0.021082
+  },
+  {
+   "scene": "letter_31",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006532
+  },
+  {
+   "scene": "letter_32",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006983
+  },
+  {
+   "scene": "letter_33",
+   "role": "answer",
+   "frames": 108,
+   "rms": 0.006347
+  },
+  {
+   "scene": "celebrate",
+   "role": "guess",
+   "frames": 144,
+   "rms": 0.007459
+  }
+ ]
+}

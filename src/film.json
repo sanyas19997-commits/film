@@ -1,0 +1,4 @@
+{
+ "width":1920,"height":1080,"fps":30,"aspect":"16:9","pixel_format":"yuv420p","matrix":"bt709",
+ "codec":"libx264","preset":"veryfast","crf":18,"gop":90,"audio":"aac","bitrate":"192k","sample_rate":44100,"layout":"stereo","dissolve_frames":26
+}

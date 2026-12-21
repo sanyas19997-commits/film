@@ -1,0 +1,10 @@
+{
+  "model": "s3-pro",
+  "reference_id": "1a75349b724e4ae48da1ba05ae1a203e",
+  "language": "ru",
+  "prosody": {"speed": 0.94, "volume": 0, "normalize_loudness": true},
+  "format": "pcm",
+  "sample_rate": 44100,
+  "normalize": false,
+  "latency": "normal"
+}

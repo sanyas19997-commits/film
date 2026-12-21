@@ -1,0 +1,348 @@
+{
+ "model": "vosk-model-small-ru-0.22",
+ "scope": "Отдельные названия, словарь из всего алфавита и вариантов чтения. Возможны совпадения по звучанию и пропуски. Не оценка диктора и не доказательство идеального произношения.",
+ "clips": [
+  {
+   "letter": "А",
+   "expected": "а",
+   "reveal": [
+    "а"
+   ],
+   "together": [
+    "а"
+   ]
+  },
+  {
+   "letter": "Б",
+   "expected": "бэ",
+   "reveal": [
+    "бэ"
+   ],
+   "together": [
+    "бэ"
+   ]
+  },
+  {
+   "letter": "В",
+   "expected": "вэ",
+   "reveal": [
+    "вэ"
+   ],
+   "together": [
+    "вэ"
+   ]
+  },
+  {
+   "letter": "Г",
+   "expected": "гэ",
+   "reveal": [
+    "гэ"
+   ],
+   "together": [
+    "гэ"
+   ]
+  },
+  {
+   "letter": "Д",
+   "expected": "дэ",
+   "reveal": [
+    "дэ"
+   ],
+   "together": [
+    "дэ"
+   ]
+  },
+  {
+   "letter": "Е",
+   "expected": "е",
+   "reveal": [
+    "е"
+   ],
+   "together": [
+    "е"
+   ]
+  },
+  {
+   "letter": "Ё",
+   "expected": "ё",
+   "reveal": [
+    "е",
+    "йо",
+    "ё"
+   ],
+   "together": [
+    "е",
+    "йо",
+    "ё"
+   ]
+  },
+  {
+   "letter": "Ж",
+   "expected": "жэ",
+   "reveal": [
+    "жэ"
+   ],
+   "together": [
+    "жэ"
+   ]
+  },
+  {
+   "letter": "З",
+   "expected": "зэ",
+   "reveal": [
+    "зэ"
+   ],
+   "together": [
+    "зэ"
+   ]
+  },
+  {
+   "letter": "И",
+   "expected": "и",
+   "reveal": [
+    "и"
+   ],
+   "together": [
+    "и"
+   ]
+  },
+  {
+   "letter": "Й",
+   "expected": "и краткое",
+   "reveal": [
+    "и краткая",
+    "и краткое"
+   ],
+   "together": [
+    "и краткая",
+    "и краткое"
+   ]
+  },
+  {
+   "letter": "К",
+   "expected": "ка",
+   "reveal": [
+    "ка"
+   ],
+   "together": [
+    "ка"
+   ]
+  },
+  {
+   "letter": "Л",
+   "expected": "эль",
+   "reveal": [
+    "эль"
+   ],
+   "together": [
+    "эль"
+   ]
+  },
+  {
+   "letter": "М",
+   "expected": "эм",
+   "reveal": [
+    "эм"
+   ],
+   "together": [
+    "эм",
+    ""
+   ]
+  },
+  {
+   "letter": "Н",
+   "expected": "эн",
+   "reveal": [
+    "эн"
+   ],
+   "together": [
+    "эн"
+   ]
+  },
+  {
+   "letter": "О",
+   "expected": "о",
+   "reveal": [
+    "о"
+   ],
+   "together": [
+    "о"
+   ]
+  },
+  {
+   "letter": "П",
+   "expected": "пэ",
+   "reveal": [
+    "пэ"
+   ],
+   "together": [
+    "пэ"
+   ]
+  },
+  {
+   "letter": "Р",
+   "expected": "эр",
+   "reveal": [
+    "эр"
+   ],
+   "together": [
+    "эр"
+   ]
+  },
+  {
+   "letter": "С",
+   "expected": "эс",
+   "reveal": [
+    "эс"
+   ],
+   "together": [
+    "эс"
+   ]
+  },
+  {
+   "letter": "Т",
+   "expected": "тэ",
+   "reveal": [
+    "тэ"
+   ],
+   "together": [
+    "тэ"
+   ]
+  },
+  {
+   "letter": "У",
+   "expected": "у",
+   "reveal": [
+    "у"
+   ],
+   "together": [
+    "у"
+   ]
+  },
+  {
+   "letter": "Ф",
+   "expected": "эф",
+   "reveal": [
+    "эф"
+   ],
+   "together": [
+    "эф"
+   ]
+  },
+  {
+   "letter": "Х",
+   "expected": "ха",
+   "reveal": [
+    "ха"
+   ],
+   "together": [
+    "ха"
+   ]
+  },
+  {
+   "letter": "Ц",
+   "expected": "цэ",
+   "reveal": [
+    "цэ"
+   ],
+   "together": [
+    "цэ"
+   ]
+  },
+  {
+   "letter": "Ч",
+   "expected": "че",
+   "reveal": [
+    "че",
+    "чё",
+    "цэ"
+   ],
+   "together": [
+    "че",
+    "чё"
+   ]
+  },
+  {
+   "letter": "Ш",
+   "expected": "ша",
+   "reveal": [
+    "ша"
+   ],
+   "together": [
+    "ша"
+   ]
+  },
+  {
+   "letter": "Щ",
+   "expected": "ща",
+   "reveal": [
+    "ща"
+   ],
+   "together": [
+    "ща"
+   ]
+  },
+  {
+   "letter": "Ъ",
+   "expected": "твёрдый знак",
+   "reveal": [
+    "твёрдый знак"
+   ],
+   "together": [
+    "твёрдый знак"
+   ]
+  },
+  {
+   "letter": "Ы",
+   "expected": "ы",
+   "reveal": [
+    "ы",
+    ""
+   ],
+   "together": [
+    "ы"
+   ]
+  },
+  {
+   "letter": "Ь",
+   "expected": "мягкий знак",
+   "reveal": [
+    "мягкий знак"
+   ],
+   "together": [
+    "мягкий знак"
+   ]
+  },
+  {
+   "letter": "Э",
+   "expected": "э",
+   "reveal": [
+    "э"
+   ],
+   "together": [
+    "э"
+   ]
+  },
+  {
+   "letter": "Ю",
+   "expected": "ю",
+   "reveal": [
+    "ю"
+   ],
+   "together": [
+    "ю"
+   ]
+  },
+  {
+   "letter": "Я",
+   "expected": "я",
+   "reveal": [
+    "я"
+   ],
+   "together": [
+    "я"
+   ]
+  }
+ ],
+ "sourceSHA256": "aa510377b9a9af3a1456fe68397aefeea9062b727541dc46eb17c13b157bf396"
+}

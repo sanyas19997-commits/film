@@ -1,0 +1,2846 @@
+{
+ "title": "Волшебная прогулка по лесу: изучаем русский алфавит",
+ "fps": 30,
+ "timing": "measured",
+ "width": 1920,
+ "height": 1080,
+ "totalFrames": 25839,
+ "places": {
+  "1": [
+   "Домик Бублика",
+   "Крыльцо в утреннем свете, за калиткой начинается золотая тропинка. Сквозь листву видна яблоня с погасшими фонариками."
+  ],
+  "2": [
+   "Лесная тропинка",
+   "Блики пруда под плакучей ивой. Вдоль тропки — старый дуб, папоротник и берёзы. Слышны птицы."
+  ],
+  "3": [
+   "Грибная поляна",
+   "Изумрудный мох на корнях, рыжие шляпки, бусины росы. К воде ведут камешки от домика с круглым окном."
+  ],
+  "4": [
+   "Ручей и мостик",
+   "Мелководье, световые блики на камнях, подвижный отражённый свет на деревянном мостике. Ручей впадает в озеро."
+  ],
+  "5": [
+   "Озеро",
+   "Голубая даль, кувшинки и рогоз, лодочка привязана у настила. На берегу — плед и корзинка для пикника."
+  ],
+  "6": [
+   "Цветочная поляна",
+   "Волны ромашек, колокольчиков и красного мака. Бабочки ведут к высоким травам. Вдали — холм и тучка."
+  ],
+  "7": [
+   "Волшебный холм",
+   "Тропка поднимается в гору. Тёплый дождик и луч солнца складываются в радугу, под ней — крыша мастерской."
+  ],
+  "8": [
+   "Сказочная мастерская",
+   "Светлое дерево, резные ставни, верстак, полки, двор с незаконченной корзиной воздушного шара. Горные вершины за окном."
+  ],
+  "9": [
+   "Воздушный шар и горы",
+   "Полёт над знакомым лесом, посадка на горной лужайке, привал у неглубокого грота, перелёт к яблоне. Тени облаков скользят по земле."
+  ],
+  "10": [
+   "Финальная поляна",
+   "Старая яблоня у домика. Лучи заката, круглый стол, гирлянда из тридцати трёх фонариков, поляна для общей встречи."
+  ]
+ },
+ "games": {
+  "guess": "Кого мы встретили?",
+  "find": "Найди букву",
+  "repeat": "Повторяй за мной",
+  "home": "Кто здесь живёт?",
+  "word": "Что начинается на эту букву?",
+  "recall": "Вспоминаем изученные буквы"
+ },
+ "scenes": [
+  {
+   "key": "start",
+   "place": 1,
+   "title": "Праздник под яблоней",
+   "direction": "Камера скользит от яблони к двери. Бублик выходит, машет зрителю. Указывает на пустые фонарики, распахивает калитку и ступает на тропу. Над травой блестит росинка.",
+   "beats": [
+    {
+     "role": "title",
+     "seconds": 3.5,
+     "start": 0,
+     "frames": 105
+    },
+    {
+     "role": "wave",
+     "speech": "Привет, мой маленький друг! Это я, Бублик. Как хорошо, что ты пришёл!",
+     "clip": "start_wave",
+     "start": 105,
+     "frames": 155
+    },
+    {
+     "role": "breath",
+     "start": 260,
+     "frames": 10
+    },
+    {
+     "role": "point",
+     "speech": "Вечером под яблоней соберутся все наши друзья. Видишь фонарики? Пока они не горят.",
+     "clip": "start_point",
+     "start": 270,
+     "frames": 182
+    },
+    {
+     "role": "breath",
+     "start": 452,
+     "frames": 10
+    },
+    {
+     "role": "invite",
+     "speech": "Пойдём в волшебный лес за огоньками! Найдём букву — загорится один огонёк.",
+     "clip": "start_invite",
+     "start": 462,
+     "frames": 164
+    },
+    {
+     "role": "breath",
+     "start": 626,
+     "frames": 10
+    },
+    {
+     "role": "gate",
+     "speech": "В русском алфавите тридцать три буквы. Давай отыщем их все!",
+     "clip": "start_gate",
+     "start": 636,
+     "frames": 131
+    },
+    {
+     "role": "walk",
+     "seconds": 2.2,
+     "start": 767,
+     "frames": 66
+    }
+   ],
+   "start": 0,
+   "lightsBefore": 0,
+   "frames": 833,
+   "lightsAfter": 0
+  },
+  {
+   "key": "letter_01",
+   "place": 2,
+   "title": "А — Аист",
+   "direction": "Тропинка выводит к пруду. За листьями ивы виден аист. Он расправляет два белых крыла с чёрной каймой и осторожно опускает ногу в воду. Бублик прикладывает лапку ко лбу.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 833,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Тише, у воды кто-то стоит на одной ноге. Узнаёшь, кто это?",
+     "clip": "letter_01_ask",
+     "start": 868,
+     "frames": 130
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 998,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Это аист! Вот какой длинный у него клюв!",
+     "clip": "letter_01_discovery",
+     "start": 1118,
+     "frames": 115
+    },
+    {
+     "role": "breath",
+     "start": 1233,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "А! Слово «аист» начинается с буквы «а». Потяни вместе со мной: а-а-а!",
+     "clip": "letter_01_reveal",
+     "start": 1243,
+     "frames": 192
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 1435,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "А — аист! Первый огонёк!",
+     "clip": "letter_01_together",
+     "start": 1543,
+     "frames": 81
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 1624,
+     "frames": 33
+    }
+   ],
+   "letter": "А",
+   "name": "а",
+   "pair": "А а",
+   "object": "Аист",
+   "word": "АИСТ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 833,
+   "lightsBefore": 0,
+   "frames": 824,
+   "lightsAfter": 1,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_02",
+   "place": 2,
+   "title": "Б — Белочка",
+   "direction": "Из дупла дуба выглядывает белочка. Выходит на ветку, поворачивает орешек лапками. Бублик машет ей и указывает на пушистый хвост.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 1657,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Гляди, из дупла торчит рыжий хвостик. Кто здесь живёт?",
+     "clip": "letter_02_ask",
+     "start": 1692,
+     "frames": 124
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 1816,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Белочка! Держит орешек двумя лапками.",
+     "clip": "letter_02_discovery",
+     "start": 1936,
+     "frames": 99
+    },
+    {
+     "role": "breath",
+     "start": 2035,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Бэ! Вот первая буква в слове «белочка». Теперь ты! Скажи: «бэ».",
+     "clip": "letter_02_reveal",
+     "start": 2045,
+     "frames": 171
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 2216,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Бэ — белочка. Получилось!",
+     "clip": "letter_02_together",
+     "start": 2324,
+     "frames": 82
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 2406,
+     "frames": 33
+    }
+   ],
+   "letter": "Б",
+   "name": "бэ",
+   "pair": "Б б",
+   "object": "Белочка",
+   "word": "БЕЛОЧКА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "home",
+    "repeat"
+   ],
+   "start": 1657,
+   "lightsBefore": 1,
+   "frames": 782,
+   "lightsAfter": 2,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_03",
+   "place": 2,
+   "title": "В — Волк",
+   "direction": "Волк выходит из-за берёзы. Колышется папоротник, уши волка поворачиваются на звук, хвост дружелюбно покачивается. Птица подхватывает его тихую песню.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 2439,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "За берёзой серый волк. Он поёт лесу добрую песенку!",
+     "clip": "letter_03_discovery",
+     "start": 2474,
+     "frames": 142
+    },
+    {
+     "role": "breath",
+     "start": 2616,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Вэ! Слово «волк» начинается с буквы «вэ». Повтори, пожалуйста!",
+     "clip": "letter_03_reveal",
+     "start": 2626,
+     "frames": 148
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 2774,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вэ — волк!",
+     "clip": "letter_03_together",
+     "start": 2882,
+     "frames": 45
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 2927,
+     "frames": 33
+    }
+   ],
+   "letter": "В",
+   "name": "вэ",
+   "pair": "В в",
+   "object": "Волк",
+   "word": "ВОЛК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 2439,
+   "lightsBefore": 2,
+   "frames": 521,
+   "lightsAfter": 3,
+   "revealOffset": 0.32
+  },
+  {
+   "key": "find_b",
+   "place": 2,
+   "title": "Найди букву",
+   "direction": "С ветки медленно опускаются три листа с буквами. После выбора белочка касается орешком нужного листа. Лист планирует к мху.",
+   "beats": [
+    {
+     "role": "challenge",
+     "speech": "Белочка спрятала свою букву на листочке. Покажи, где буква «бэ»!",
+     "clip": "find_b_challenge",
+     "start": 2960,
+     "frames": 139
+    },
+    {
+     "role": "choose",
+     "seconds": 4.5,
+     "start": 3099,
+     "frames": 135
+    },
+    {
+     "role": "solution",
+     "speech": "Вот она! Бэ — белочка. В путь!",
+     "clip": "find_b_solution",
+     "start": 3234,
+     "frames": 105
+    },
+    {
+     "role": "confirm",
+     "seconds": 1.35,
+     "start": 3339,
+     "frames": 41
+    }
+   ],
+   "games": [
+    "find"
+   ],
+   "options": [
+    "В",
+    "А",
+    "Б"
+   ],
+   "correct": 2,
+   "target": "Б",
+   "start": 2960,
+   "lightsBefore": 3,
+   "frames": 420,
+   "lightsAfter": 3
+  },
+  {
+   "key": "letter_04",
+   "place": 3,
+   "title": "Г — Гриб",
+   "direction": "Бублик нагибается к опавшему листу. Тот соскальзывает со шляпки боровика. Росинка скатывается по краю. Гриб остаётся в земле.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 3380,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "А под листочком вырос гриб. Шляпка у него как зонтик!",
+     "clip": "letter_04_discovery",
+     "start": 3415,
+     "frames": 136
+    },
+    {
+     "role": "breath",
+     "start": 3551,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Гэ! Это первая буква слова «гриб». Как она называется? Повтори: гэ!",
+     "clip": "letter_04_reveal",
+     "start": 3561,
+     "frames": 177
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 3738,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: гэ — гриб!",
+     "clip": "letter_04_together",
+     "start": 3846,
+     "frames": 79
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 3925,
+     "frames": 33
+    }
+   ],
+   "letter": "Г",
+   "name": "гэ",
+   "pair": "Г г",
+   "object": "Гриб",
+   "word": "ГРИБ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 3380,
+   "lightsBefore": 3,
+   "frames": 578,
+   "lightsAfter": 4,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_05",
+   "place": 3,
+   "title": "Д — Домик",
+   "direction": "За очень большим грибом открывается вид на домик. Ветер хлопает ставней. Из трубы поднимается завиток пара, под окном следы ведут к ручью.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 3958,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Смотри, крошечный домик! У него круглое окошко.",
+     "clip": "letter_05_discovery",
+     "start": 3993,
+     "frames": 116
+    },
+    {
+     "role": "breath",
+     "start": 4109,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Дэ! С этой буквы начинается слово «домик». Повтори за мной: дэ!",
+     "clip": "letter_05_reveal",
+     "start": 4119,
+     "frames": 165
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 4284,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! Дэ — домик!",
+     "clip": "letter_05_together",
+     "start": 4392,
+     "frames": 76
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 4468,
+     "frames": 33
+    }
+   ],
+   "letter": "Д",
+   "name": "дэ",
+   "pair": "Д д",
+   "object": "Домик",
+   "word": "ДОМИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 3958,
+   "lightsBefore": 4,
+   "frames": 543,
+   "lightsAfter": 5,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_06",
+   "place": 4,
+   "title": "Е — Енот",
+   "direction": "Тропка от домика ныряет к воде. Из-за угла выглядывает енот с полосатым хвостом. Он пускает по ручью кораблик из листка.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 4501,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "А кто живёт в этом домике? Смотри, вот и хозяин!",
+     "clip": "letter_06_ask",
+     "start": 4536,
+     "frames": 108
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 4644,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Это енот! Он отправил листочек в плавание.",
+     "clip": "letter_06_discovery",
+     "start": 4764,
+     "frames": 108
+    },
+    {
+     "role": "breath",
+     "start": 4872,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Е! Вот первая буква в слове «енот». Теперь ты! Скажи: «е».",
+     "clip": "letter_06_reveal",
+     "start": 4882,
+     "frames": 171
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 5053,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Е — енот. Получилось!",
+     "clip": "letter_06_together",
+     "start": 5161,
+     "frames": 79
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 5240,
+     "frames": 33
+    }
+   ],
+   "letter": "Е",
+   "name": "е",
+   "pair": "Е е",
+   "object": "Енот",
+   "word": "ЕНОТ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "home",
+    "repeat"
+   ],
+   "start": 4501,
+   "lightsBefore": 5,
+   "frames": 772,
+   "lightsAfter": 6,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_07",
+   "place": 4,
+   "title": "Ё — Ёжик",
+   "direction": "Рядом с мостом вдоль берега неторопливо семенит ёжик. Вслушивается, шевелит носом. Над буквой вспыхивают две отдельные капельки.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 5273,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "У мостика шуршит ёжик. Спинка в иголках, а носик гладкий!",
+     "clip": "letter_07_discovery",
+     "start": 5308,
+     "frames": 153
+    },
+    {
+     "role": "breath",
+     "start": 5461,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ё! С неё начинается слово «ёжик». Видишь две точки сверху? Повтори за мной: ё!",
+     "clip": "letter_07_reveal",
+     "start": 5471,
+     "frames": 207
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 5678,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ё — ёжик!",
+     "clip": "letter_07_together",
+     "start": 5786,
+     "frames": 48
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 5834,
+     "frames": 33
+    }
+   ],
+   "letter": "Ё",
+   "name": "ё",
+   "pair": "Ё ё",
+   "object": "Ёжик",
+   "word": "ЁЖИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 5273,
+   "lightsBefore": 6,
+   "frames": 594,
+   "lightsAfter": 7,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "find_yo",
+   "place": 4,
+   "title": "Две капельки",
+   "direction": "Буквы отражаются в воде под мостиком. При ответе две капли подскакивают точно над Ё. Бублик переходит мост, камера следует за ним.",
+   "beats": [
+    {
+     "role": "challenge",
+     "speech": "На какой букве две точки? Найди букву «ё»!",
+     "clip": "find_yo_challenge",
+     "start": 5867,
+     "frames": 110
+    },
+    {
+     "role": "choose",
+     "seconds": 4.5,
+     "start": 5977,
+     "frames": 135
+    },
+    {
+     "role": "solution",
+     "speech": "Вот эти две точки! Ё — ёжик!",
+     "clip": "find_yo_solution",
+     "start": 6112,
+     "frames": 105
+    },
+    {
+     "role": "confirm",
+     "seconds": 1.35,
+     "start": 6217,
+     "frames": 41
+    }
+   ],
+   "games": [
+    "find"
+   ],
+   "options": [
+    "Е",
+    "Ё",
+    "Б"
+   ],
+   "correct": 1,
+   "target": "Ё",
+   "start": 5867,
+   "lightsBefore": 7,
+   "frames": 391,
+   "lightsAfter": 7
+  },
+  {
+   "key": "letter_08",
+   "place": 4,
+   "title": "Ж — Жираф",
+   "direction": "У дальнего конца мостика Бублик замечает гостя из тёплых краёв. Камера отъезжает, чтобы поместилась длинная шея. Жираф наклоняется к ветке и кивает.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 6258,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Ого, к нам в гости приехал жираф! Дотянулся до самой макушки ивы.",
+     "clip": "letter_08_discovery",
+     "start": 6293,
+     "frames": 179
+    },
+    {
+     "role": "breath",
+     "start": 6472,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Жэ! Это первая буква слова «жираф». Как она называется? Повтори: жэ!",
+     "clip": "letter_08_reveal",
+     "start": 6482,
+     "frames": 183
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 6665,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: жэ — жираф!",
+     "clip": "letter_08_together",
+     "start": 6773,
+     "frames": 85
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 6858,
+     "frames": 33
+    }
+   ],
+   "letter": "Ж",
+   "name": "жэ",
+   "pair": "Ж ж",
+   "object": "Жираф",
+   "word": "ЖИРАФ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 6258,
+   "lightsBefore": 7,
+   "frames": 633,
+   "lightsAfter": 8,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_09",
+   "place": 4,
+   "title": "З — Зайчик",
+   "direction": "Из травы видны уши. Зайчик прыгает по камням вдоль воды, останавливается, поводит ушами и показывает лапкой на озеро.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 6891,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Чьи это длинные ушки выглядывают из травы?",
+     "clip": "letter_09_ask",
+     "start": 6926,
+     "frames": 94
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 7020,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Зайчик! Прыг да скок, и он уже на берегу!",
+     "clip": "letter_09_discovery",
+     "start": 7140,
+     "frames": 100
+    },
+    {
+     "role": "breath",
+     "start": 7240,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Зэ! С этой буквы начинается слово «зайчик». Повтори за мной: зэ!",
+     "clip": "letter_09_reveal",
+     "start": 7250,
+     "frames": 161
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 7411,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! Зэ — зайчик!",
+     "clip": "letter_09_together",
+     "start": 7519,
+     "frames": 81
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 7600,
+     "frames": 33
+    }
+   ],
+   "letter": "З",
+   "name": "зэ",
+   "pair": "З з",
+   "object": "Зайчик",
+   "word": "ЗАЙЧИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 6891,
+   "lightsBefore": 8,
+   "frames": 742,
+   "lightsAfter": 9,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_10",
+   "place": 5,
+   "title": "И — Игрушка",
+   "direction": "Бублик идёт по настилу. На верёвочке качается деревянная уточка на колёсиках. Бублик прокатывает её по настилу, колёса вращаются.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 7633,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Здесь уточка на колёсиках. Она не живая. Это игрушка!",
+     "clip": "letter_10_discovery",
+     "start": 7668,
+     "frames": 131
+    },
+    {
+     "role": "breath",
+     "start": 7799,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "И! Вот первая буква в слове «игрушка». Теперь ты! Скажи: «и».",
+     "clip": "letter_10_reveal",
+     "start": 7809,
+     "frames": 173
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 7982,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "И — игрушка. Покатили!",
+     "clip": "letter_10_together",
+     "start": 8090,
+     "frames": 76
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 8166,
+     "frames": 33
+    }
+   ],
+   "letter": "И",
+   "name": "и",
+   "pair": "И и",
+   "object": "Игрушка",
+   "word": "ИГРУШКА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 7633,
+   "lightsBefore": 9,
+   "frames": 566,
+   "lightsAfter": 10,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_11",
+   "place": 5,
+   "title": "Й — Йогурт",
+   "direction": "Пикник на берегу. В корзинке стоит открытая чашечка с густым йогуртом и ягодкой. Рядом с парой Й й кратко появляется образец И и, дужки мягко выделяются.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 8199,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "В корзинке наш завтрак! Это йогурт с ягодами.",
+     "clip": "letter_11_discovery",
+     "start": 8234,
+     "frames": 106
+    },
+    {
+     "role": "breath",
+     "start": 8340,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "И краткое. Так называется первая буква слова «йогурт». Сверху у неё дужка. Повтори: и краткое!",
+     "clip": "letter_11_reveal",
+     "start": 8350,
+     "frames": 250
+    },
+    {
+     "role": "answer",
+     "seconds": 4.3,
+     "start": 8600,
+     "frames": 129
+    },
+    {
+     "role": "together",
+     "speech": "И краткое — йогурт!",
+     "clip": "letter_11_together",
+     "start": 8729,
+     "frames": 59
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 8788,
+     "frames": 33
+    }
+   ],
+   "letter": "Й",
+   "name": "и краткое",
+   "pair": "Й й",
+   "object": "Йогурт",
+   "word": "ЙОГУРТ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 8199,
+   "lightsBefore": 10,
+   "frames": 622,
+   "lightsAfter": 11,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_12",
+   "place": 5,
+   "title": "К — Котик",
+   "direction": "Бублик слышит мурлыканье. Котик на краю пледа тянется, плавно выгибает спину, жмурится и шевелит кончиком хвоста.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 8821,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Слышишь, кто это так тихонько мурчит?",
+     "clip": "letter_12_ask",
+     "start": 8856,
+     "frames": 84
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 8940,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Котик! Он пригрелся на солнышке и мурлычет.",
+     "clip": "letter_12_discovery",
+     "start": 9060,
+     "frames": 115
+    },
+    {
+     "role": "breath",
+     "start": 9175,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ка! Это первая буква слова «котик». Как она называется? Повтори: ка!",
+     "clip": "letter_12_reveal",
+     "start": 9185,
+     "frames": 170
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 9355,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: ка — котик!",
+     "clip": "letter_12_together",
+     "start": 9463,
+     "frames": 79
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 9542,
+     "frames": 33
+    }
+   ],
+   "letter": "К",
+   "name": "ка",
+   "pair": "К к",
+   "object": "Котик",
+   "word": "КОТИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 8821,
+   "lightsBefore": 11,
+   "frames": 754,
+   "lightsAfter": 12,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "word_g",
+   "place": 5,
+   "title": "Что начинается на эту букву?",
+   "direction": "Бублик показывает Г г. В лодочке по одному появляются знакомые объекты без подписей. После выбора подплывает правильный предмет, под ним возникает слово с яркой Г.",
+   "beats": [
+    {
+     "role": "challenge",
+     "speech": "Буква «гэ». Какое слово начинается с неё? Домик, гриб или котик?",
+     "clip": "word_g_challenge",
+     "start": 9575,
+     "frames": 174
+    },
+    {
+     "role": "choose",
+     "seconds": 4.5,
+     "start": 9749,
+     "frames": 135
+    },
+    {
+     "role": "solution",
+     "speech": "Гриб! Слышишь? Гэ — гриб!",
+     "clip": "word_g_solution",
+     "start": 9884,
+     "frames": 87
+    },
+    {
+     "role": "confirm",
+     "seconds": 1.35,
+     "start": 9971,
+     "frames": 41
+    }
+   ],
+   "games": [
+    "word"
+   ],
+   "options": [
+    "Домик",
+    "Гриб",
+    "Котик"
+   ],
+   "correct": 1,
+   "target": "Г",
+   "start": 9575,
+   "lightsBefore": 12,
+   "frames": 437,
+   "lightsAfter": 12
+  },
+  {
+   "key": "letter_13",
+   "place": 6,
+   "title": "Л — Лиса",
+   "direction": "Камера поднимается над камышами и попадает в море цветов. Между ромашками идёт рыжая лиса, осторожно опускает мордочку к бабочке. Пушистый хвост изгибается.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 10012,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "За бабочкой крадётся лиса. Хвостом щекочет ромашки!",
+     "clip": "letter_13_discovery",
+     "start": 10047,
+     "frames": 142
+    },
+    {
+     "role": "breath",
+     "start": 10189,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эль! С этой буквы начинается слово «лиса». Повтори за мной: эль!",
+     "clip": "letter_13_reveal",
+     "start": 10199,
+     "frames": 155
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 10354,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! Эль — лиса!",
+     "clip": "letter_13_together",
+     "start": 10462,
+     "frames": 75
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 10537,
+     "frames": 33
+    }
+   ],
+   "letter": "Л",
+   "name": "эль",
+   "pair": "Л л",
+   "object": "Лиса",
+   "word": "ЛИСА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 10012,
+   "lightsBefore": 12,
+   "frames": 558,
+   "lightsAfter": 13,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_14",
+   "place": 6,
+   "title": "М — Мишка",
+   "direction": "У пчелиного луга Бублик оборачивается на зрителя, широко улыбается и кладёт лапки себе на грудь. Здесь мишка — сам Бублик, не второй медведь.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 10570,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Кто же тут любит мёд? Да это я, Бублик! Я мишка!",
+     "clip": "letter_14_discovery",
+     "start": 10605,
+     "frames": 140
+    },
+    {
+     "role": "breath",
+     "start": 10745,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эм! Вот первая буква в слове «мишка». Теперь ты! Скажи: «эм».",
+     "clip": "letter_14_reveal",
+     "start": 10755,
+     "frames": 164
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 10919,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Эм — мишка! Вот я!",
+     "clip": "letter_14_together",
+     "start": 11027,
+     "frames": 70
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 11097,
+     "frames": 33
+    }
+   ],
+   "letter": "М",
+   "name": "эм",
+   "pair": "М м",
+   "object": "Мишка",
+   "word": "МИШКА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 10570,
+   "lightsBefore": 13,
+   "frames": 560,
+   "lightsAfter": 14,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_15",
+   "place": 6,
+   "title": "Н — Носорог",
+   "direction": "Из-за высокой травы выходит второй гость, носорог. Он плавно покачивает головой, на рог садится бабочка. Бублик и носорог на миг замирают и улыбаются.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 11130,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "К нам пришёл носорог! Бабочка села ему прямо на рог!",
+     "clip": "letter_15_discovery",
+     "start": 11165,
+     "frames": 131
+    },
+    {
+     "role": "breath",
+     "start": 11296,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эн! Слово «носорог» начинается с буквы «эн». Повтори, пожалуйста!",
+     "clip": "letter_15_reveal",
+     "start": 11306,
+     "frames": 142
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 11448,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Эн — носорог!",
+     "clip": "letter_15_together",
+     "start": 11556,
+     "frames": 48
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 11604,
+     "frames": 33
+    }
+   ],
+   "letter": "Н",
+   "name": "эн",
+   "pair": "Н н",
+   "object": "Носорог",
+   "word": "НОСОРОГ",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 11130,
+   "lightsBefore": 14,
+   "frames": 507,
+   "lightsAfter": 15,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_16",
+   "place": 6,
+   "title": "О — Облако",
+   "direction": "Тень расплывается по тропе. Бублик смотрит наверх. Над полем плывёт белое облако с двумя выступами, похожими на ушки. Камера снова находит дорогу.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 11637,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Над нами плывёт облако. Смотри, оно похоже на зайчика!",
+     "clip": "letter_16_discovery",
+     "start": 11672,
+     "frames": 134
+    },
+    {
+     "role": "breath",
+     "start": 11806,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "О! Это первая буква слова «облако». Как она называется? Повтори: о!",
+     "clip": "letter_16_reveal",
+     "start": 11816,
+     "frames": 179
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 11995,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: о — облако!",
+     "clip": "letter_16_together",
+     "start": 12103,
+     "frames": 78
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 12181,
+     "frames": 33
+    }
+   ],
+   "letter": "О",
+   "name": "о",
+   "pair": "О о",
+   "object": "Облако",
+   "word": "ОБЛАКО",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 11637,
+   "lightsBefore": 15,
+   "frames": 577,
+   "lightsAfter": 16,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_17",
+   "place": 6,
+   "title": "П — Петушок",
+   "direction": "На изгородь у подножия холма взлетает петушок. Он взмахивает крыльями и поёт. За спиной показалась тучка, первые капли попадают в цветы.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 12214,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Кто это запел на заборе?",
+     "clip": "letter_17_ask",
+     "start": 12249,
+     "frames": 56
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 12305,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Это петушок! Какой у него яркий гребешок!",
+     "clip": "letter_17_discovery",
+     "start": 12425,
+     "frames": 116
+    },
+    {
+     "role": "breath",
+     "start": 12541,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Пэ! С этой буквы начинается слово «петушок». Повтори за мной: пэ!",
+     "clip": "letter_17_reveal",
+     "start": 12551,
+     "frames": 161
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 12712,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! Пэ — петушок!",
+     "clip": "letter_17_together",
+     "start": 12820,
+     "frames": 76
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 12896,
+     "frames": 33
+    }
+   ],
+   "letter": "П",
+   "name": "пэ",
+   "pair": "П п",
+   "object": "Петушок",
+   "word": "ПЕТУШОК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 12214,
+   "lightsBefore": 16,
+   "frames": 715,
+   "lightsAfter": 17,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "recall_l",
+   "place": 7,
+   "title": "Вспоминаем на холме",
+   "direction": "Под большим листом пережидаем дождик. Лиса осторожно просовывает мордочку. Три знакомые буквы в бусинах дождя. На ответе блестит только первая.",
+   "beats": [
+    {
+     "role": "challenge",
+     "speech": "Пока идёт дождик, давай вспомним. С какой буквы начинается слово «лиса»?",
+     "clip": "recall_l_challenge",
+     "start": 12929,
+     "frames": 165
+    },
+    {
+     "role": "choose",
+     "seconds": 4.5,
+     "start": 13094,
+     "frames": 135
+    },
+    {
+     "role": "solution",
+     "speech": "Эль! Лиса! А кого ещё мы встретили?",
+     "clip": "recall_l_solution",
+     "start": 13229,
+     "frames": 94
+    },
+    {
+     "role": "confirm",
+     "seconds": 1.35,
+     "start": 13323,
+     "frames": 41
+    }
+   ],
+   "games": [
+    "recall"
+   ],
+   "options": [
+    "Л",
+    "М",
+    "К"
+   ],
+   "correct": 0,
+   "target": "Л",
+   "start": 12929,
+   "lightsBefore": 17,
+   "frames": 435,
+   "lightsAfter": 17
+  },
+  {
+   "key": "recall_k",
+   "place": 7,
+   "title": "Кто мурлыкал?",
+   "direction": "На каплях появляются движущиеся отражения котика, енота и зайчика. Котик жмурится. После паузы появляется пара К к. Из-за тучки выходит луч.",
+   "beats": [
+    {
+     "role": "challenge",
+     "speech": "Помнишь, кто мурлыкал возле озера? Покажи его!",
+     "clip": "recall_k_challenge",
+     "start": 13364,
+     "frames": 96
+    },
+    {
+     "role": "choose",
+     "seconds": 4.5,
+     "start": 13460,
+     "frames": 135
+    },
+    {
+     "role": "solution",
+     "speech": "Конечно, котик! Ка — котик. Смотри, дождик прошёл!",
+     "clip": "recall_k_solution",
+     "start": 13595,
+     "frames": 140
+    },
+    {
+     "role": "confirm",
+     "seconds": 1.35,
+     "start": 13735,
+     "frames": 41
+    }
+   ],
+   "games": [
+    "recall"
+   ],
+   "options": [
+    "Енот",
+    "Зайчик",
+    "Котик"
+   ],
+   "correct": 2,
+   "target": "К",
+   "start": 13364,
+   "lightsBefore": 17,
+   "frames": 412,
+   "lightsAfter": 17
+  },
+  {
+   "key": "letter_18",
+   "place": 7,
+   "title": "Р — Радуга",
+   "direction": "По уходящим каплям над холмом разворачивается радуга. Бублик взглядом и лапой ведёт по дуге к крыше мастерской.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 13776,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Через весь холм перекинулась радуга. Разноцветный мостик в небе!",
+     "clip": "letter_18_discovery",
+     "start": 13811,
+     "frames": 156
+    },
+    {
+     "role": "breath",
+     "start": 13967,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эр! Вот первая буква в слове «радуга». Теперь ты! Скажи: «эр».",
+     "clip": "letter_18_reveal",
+     "start": 13977,
+     "frames": 161
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 14138,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Эр — радуга. Получилось!",
+     "clip": "letter_18_together",
+     "start": 14246,
+     "frames": 79
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 14325,
+     "frames": 33
+    }
+   ],
+   "letter": "Р",
+   "name": "эр",
+   "pair": "Р р",
+   "object": "Радуга",
+   "word": "РАДУГА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 13776,
+   "lightsBefore": 17,
+   "frames": 582,
+   "lightsAfter": 18,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_19",
+   "place": 7,
+   "title": "С — Солнышко",
+   "direction": "Из-за облаков появляется солнечный диск, травинки в росе блестят. Светлый блик движется по лапке, Бублик поворачивает её к зрителю.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 14358,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Солнышко выглянуло! Согрело мне лапки. А тебе?",
+     "clip": "letter_19_discovery",
+     "start": 14393,
+     "frames": 115
+    },
+    {
+     "role": "breath",
+     "start": 14508,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эс! Слово «солнышко» начинается с буквы «эс». Повтори, пожалуйста!",
+     "clip": "letter_19_reveal",
+     "start": 14518,
+     "frames": 158
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 14676,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Эс — солнышко!",
+     "clip": "letter_19_together",
+     "start": 14784,
+     "frames": 50
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 14834,
+     "frames": 33
+    }
+   ],
+   "letter": "С",
+   "name": "эс",
+   "pair": "С с",
+   "object": "Солнышко",
+   "word": "СОЛНЫШКО",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 14358,
+   "lightsBefore": 18,
+   "frames": 509,
+   "lightsAfter": 19,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_20",
+   "place": 7,
+   "title": "Т — Тигр",
+   "direction": "Тигр спускается с гребня холма вслед за лентой воздушного шара. Полосатый хвост плавно рисует дуги. Тигр возвращает ленту Бублику.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 14867,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "А вот и тигр! Принёс нам ленточку. Она ведёт к мастерской!",
+     "clip": "letter_20_discovery",
+     "start": 14902,
+     "frames": 137
+    },
+    {
+     "role": "breath",
+     "start": 15039,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Тэ! Это первая буква слова «тигр». Как она называется? Повтори: тэ!",
+     "clip": "letter_20_reveal",
+     "start": 15049,
+     "frames": 180
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 15229,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: тэ — тигр!",
+     "clip": "letter_20_together",
+     "start": 15337,
+     "frames": 78
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 15415,
+     "frames": 33
+    }
+   ],
+   "letter": "Т",
+   "name": "тэ",
+   "pair": "Т т",
+   "object": "Тигр",
+   "word": "ТИГР",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 14867,
+   "lightsBefore": 19,
+   "frames": 581,
+   "lightsAfter": 20,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_21",
+   "place": 7,
+   "title": "У — Улитка",
+   "direction": "Возле порога на листе ползёт улитка. Бублик приседает, ждёт, пока она вытянет усики. След блестит. Камера переходит с улитки на открытую дверь.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 15448,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "На листике ползёт улитка. Свой домик она носит на спине!",
+     "clip": "letter_21_discovery",
+     "start": 15483,
+     "frames": 133
+    },
+    {
+     "role": "breath",
+     "start": 15616,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "У! С этой буквы начинается слово «улитка». Повтори за мной: у!",
+     "clip": "letter_21_reveal",
+     "start": 15626,
+     "frames": 167
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 15793,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! У — улитка!",
+     "clip": "letter_21_together",
+     "start": 15901,
+     "frames": 76
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 15977,
+     "frames": 33
+    }
+   ],
+   "letter": "У",
+   "name": "у",
+   "pair": "У у",
+   "object": "Улитка",
+   "word": "УЛИТКА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 15448,
+   "lightsBefore": 20,
+   "frames": 562,
+   "lightsAfter": 21,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_22",
+   "place": 8,
+   "title": "Ф — Фонарик",
+   "direction": "Внутри мастерской Бублик поднимает маленький фонарик со стола. Мягкий свет проходит по деревянным полкам и находит кого-то за катушкой.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 16010,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Вот фонарик! Зажжём его и посмотрим, кто там шуршит.",
+     "clip": "letter_22_discovery",
+     "start": 16045,
+     "frames": 124
+    },
+    {
+     "role": "breath",
+     "start": 16169,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Эф! Вот первая буква в слове «фонарик». Теперь ты! Скажи: «эф».",
+     "clip": "letter_22_reveal",
+     "start": 16179,
+     "frames": 167
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 16346,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Эф — фонарик. Получилось!",
+     "clip": "letter_22_together",
+     "start": 16454,
+     "frames": 76
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 16530,
+     "frames": 33
+    }
+   ],
+   "letter": "Ф",
+   "name": "эф",
+   "pair": "Ф ф",
+   "object": "Фонарик",
+   "word": "ФОНАРИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 16010,
+   "lightsBefore": 21,
+   "frames": 553,
+   "lightsAfter": 22,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_23",
+   "place": 8,
+   "title": "Х — Хомячок",
+   "direction": "Хомячок выходит из-за катушки, берёт семечко передними лапами. Щёки округляются. Под столом видны следы цыплёнка.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 16563,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Какие круглые щёчки! Кто спрятался за катушкой?",
+     "clip": "letter_23_ask",
+     "start": 16598,
+     "frames": 121
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 16719,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Хомячок! Запас семечко за щекой.",
+     "clip": "letter_23_discovery",
+     "start": 16839,
+     "frames": 91
+    },
+    {
+     "role": "breath",
+     "start": 16930,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ха! Слово «хомячок» начинается с буквы «ха». Повтори, пожалуйста!",
+     "clip": "letter_23_reveal",
+     "start": 16940,
+     "frames": 143
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 17083,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ха — хомячок!",
+     "clip": "letter_23_together",
+     "start": 17191,
+     "frames": 53
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 17244,
+     "frames": 33
+    }
+   ],
+   "letter": "Х",
+   "name": "ха",
+   "pair": "Х х",
+   "object": "Хомячок",
+   "word": "ХОМЯЧОК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 16563,
+   "lightsBefore": 22,
+   "frames": 714,
+   "lightsAfter": 23,
+   "revealOffset": 0.16
+  },
+  {
+   "key": "letter_24",
+   "place": 8,
+   "title": "Ц — Цыплёнок",
+   "direction": "Цыплёнок семенит к двери во двор. Постукивает клювом по дощечке, хлопает маленькими крылышками и зовёт наружу.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 17277,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Жёлтый цыплёнок! Зовёт нас во двор. Пойдём за ним!",
+     "clip": "letter_24_discovery",
+     "start": 17312,
+     "frames": 113
+    },
+    {
+     "role": "breath",
+     "start": 17425,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Цэ! Это первая буква слова «цыплёнок». Как она называется? Повтори: цэ!",
+     "clip": "letter_24_reveal",
+     "start": 17435,
+     "frames": 177
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 17612,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: цэ — цыплёнок!",
+     "clip": "letter_24_together",
+     "start": 17720,
+     "frames": 88
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 17808,
+     "frames": 33
+    }
+   ],
+   "letter": "Ц",
+   "name": "цэ",
+   "pair": "Ц ц",
+   "object": "Цыплёнок",
+   "word": "ЦЫПЛЁНОК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 17277,
+   "lightsBefore": 23,
+   "frames": 564,
+   "lightsAfter": 24,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_25",
+   "place": 8,
+   "title": "Ч — Черепаха",
+   "direction": "По двору идёт черепаха. Поочерёдно переставляет лапы, втягивает и вытягивает голову. На панцире — лёгкая катушка с лентой, уходящей к скамейке.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 17841,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Черепаха несёт нам катушку. Вот какая крепкая у неё спинка!",
+     "clip": "letter_25_discovery",
+     "start": 17876,
+     "frames": 155
+    },
+    {
+     "role": "breath",
+     "start": 18031,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Че! С этой буквы начинается слово «черепаха». Повтори за мной: че!",
+     "clip": "letter_25_reveal",
+     "start": 18041,
+     "frames": 171
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 18212,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Вместе! Че — черепаха!",
+     "clip": "letter_25_together",
+     "start": 18320,
+     "frames": 84
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 18404,
+     "frames": 33
+    }
+   ],
+   "letter": "Ч",
+   "name": "че",
+   "pair": "Ч ч",
+   "object": "Черепаха",
+   "word": "ЧЕРЕПАХА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 17841,
+   "lightsBefore": 24,
+   "frames": 596,
+   "lightsAfter": 25,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_26",
+   "place": 8,
+   "title": "Ш — Шарик",
+   "direction": "На конце ленты — красный шарик. Он всплывает над скамейкой, медленно качается, оставаясь привязанным. Камера открывает за ним гораздо больший воздушный шар с корзиной.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 18437,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "А на ленточке шарик! Ой, за ним ещё один, огромный!",
+     "clip": "letter_26_discovery",
+     "start": 18472,
+     "frames": 143
+    },
+    {
+     "role": "breath",
+     "start": 18615,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ша! Вот первая буква в слове «шарик». Теперь ты! Скажи: «ша».",
+     "clip": "letter_26_reveal",
+     "start": 18625,
+     "frames": 165
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 18790,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ша — шарик. Получилось!",
+     "clip": "letter_26_together",
+     "start": 18898,
+     "frames": 78
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 18976,
+     "frames": 33
+    }
+   ],
+   "letter": "Ш",
+   "name": "ша",
+   "pair": "Ш ш",
+   "object": "Шарик",
+   "word": "ШАРИК",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 18437,
+   "lightsBefore": 25,
+   "frames": 572,
+   "lightsAfter": 26,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_27",
+   "place": 8,
+   "title": "Щ — Щётка",
+   "direction": "Бублик берёт щётку за ручку, сметает листочки из стоящей на земле корзины. Щетинки сгибаются, листья кружатся и уносятся ветром.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 19009,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Нам поможет щётка. Раз, два! В корзине воздушного шара чисто!",
+     "clip": "letter_27_discovery",
+     "start": 19044,
+     "frames": 159
+    },
+    {
+     "role": "breath",
+     "start": 19203,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ща! Слово «щётка» начинается с буквы «ща». Повтори, пожалуйста!",
+     "clip": "letter_27_reveal",
+     "start": 19213,
+     "frames": 162
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 19375,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ща — щётка!",
+     "clip": "letter_27_together",
+     "start": 19483,
+     "frames": 48
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 19531,
+     "frames": 33
+    }
+   ],
+   "letter": "Щ",
+   "name": "ща",
+   "pair": "Щ щ",
+   "object": "Щётка",
+   "word": "ЩЁТКА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 19009,
+   "lightsBefore": 26,
+   "frames": 555,
+   "lightsAfter": 27,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "flight",
+   "place": 9,
+   "title": "Над знакомым лесом",
+   "direction": "Бублик заходит в корзину, закрывает дверцу. Сначала вместе с ним видим знакомый мостик, потом общий план шара над озером. Плавное снижение и мягкая посадка у гор. Бублик выходит только после остановки.",
+   "beats": [
+    {
+     "role": "board",
+     "speech": "Корзинка готова. Устроимся поудобнее. Полетели!",
+     "clip": "flight_board",
+     "start": 19564,
+     "frames": 122
+    },
+    {
+     "role": "rise",
+     "seconds": 3.2,
+     "start": 19686,
+     "frames": 96
+    },
+    {
+     "role": "look",
+     "speech": "Какой маленький внизу мостик! А вон наше озеро!",
+     "clip": "flight_look",
+     "start": 19782,
+     "frames": 113
+    },
+    {
+     "role": "pan",
+     "seconds": 3,
+     "start": 19895,
+     "frames": 90
+    },
+    {
+     "role": "land",
+     "speech": "За горами осталось найти ещё шесть огоньков. Приземляемся!",
+     "clip": "flight_land",
+     "start": 19985,
+     "frames": 136
+    },
+    {
+     "role": "settle",
+     "seconds": 2,
+     "start": 20121,
+     "frames": 60
+    }
+   ],
+   "start": 19564,
+   "lightsBefore": 27,
+   "frames": 617,
+   "lightsAfter": 27
+  },
+  {
+   "key": "letter_28",
+   "place": 9,
+   "title": "Ъ — Твёрдый знак",
+   "direction": "Зайчик на горной поляне садится, а затем съедает морковку. Два действия повторяются в миниатюре. Надпись СЕЛ раздвигается после С. С появлением Ъ читаем СЪЕЛ.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 20181,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Зайчик сел. А потом съел морковку! Слушай: сел — съел. Что изменилось?",
+     "clip": "letter_28_discovery",
+     "start": 20216,
+     "frames": 201
+    },
+    {
+     "role": "breath",
+     "start": 20417,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Твёрдый знак! В слове «съел» он разделяет буквы «эс» и «е». Сам он не звучит. Повтори название: твёрдый знак!",
+     "clip": "letter_28_reveal",
+     "start": 20427,
+     "frames": 282
+    },
+    {
+     "role": "answer",
+     "seconds": 4.5,
+     "start": 20709,
+     "frames": 135
+    },
+    {
+     "role": "together",
+     "speech": "Твёрдый знак. Сел — съел!",
+     "clip": "letter_28_together",
+     "start": 20844,
+     "frames": 78
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 20922,
+     "frames": 33
+    }
+   ],
+   "letter": "Ъ",
+   "name": "твёрдый знак",
+   "pair": "Ъ ъ",
+   "object": "Твёрдый знак",
+   "word": "СЪЕЛ",
+   "highlight": 1,
+   "contrast": "СЕЛ",
+   "games": [
+    "repeat"
+   ],
+   "start": 20181,
+   "lightsBefore": 27,
+   "frames": 774,
+   "lightsAfter": 28,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_29",
+   "place": 9,
+   "title": "Ы — Сыр",
+   "direction": "Следующий привал у скалы. В корзинке для пикника виден кусочек сыра с дырочками. С и Р сдвигаются к краям дощечки, Ы встаёт посередине. Бублик ведёт лапкой слева направо.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 20955,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Достану из корзинки сыр. В этот раз буква спряталась внутри слова!",
+     "clip": "letter_29_discovery",
+     "start": 20990,
+     "frames": 155
+    },
+    {
+     "role": "breath",
+     "start": 21145,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ы! В слове «сыр» буква «ы» стоит посередине. Потяни за мной: ы-ы-ы!",
+     "clip": "letter_29_reveal",
+     "start": 21155,
+     "frames": 207
+    },
+    {
+     "role": "answer",
+     "seconds": 4.2,
+     "start": 21362,
+     "frames": 126
+    },
+    {
+     "role": "together",
+     "speech": "Ы. Сыр! Нашли в серединке!",
+     "clip": "letter_29_together",
+     "start": 21488,
+     "frames": 82
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 21570,
+     "frames": 33
+    }
+   ],
+   "letter": "Ы",
+   "name": "ы",
+   "pair": "Ы ы",
+   "object": "Сыр",
+   "word": "СЫР",
+   "highlight": 1,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 20955,
+   "lightsBefore": 28,
+   "frames": 648,
+   "lightsAfter": 29,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_30",
+   "place": 9,
+   "title": "Ь — Мягкий знак",
+   "direction": "У корзины лежат коробочка с уголком и кусочек рисовального угля. Бублик обводит угол коробочки. К слову УГОЛ присоединяется Ь. Бублик углём рисует на бумаге стрелку к гроту.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 21603,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Вот угол коробки. А вот уголь. Им можно рисовать! Послушай: угол — уголь.",
+     "clip": "letter_30_discovery",
+     "start": 21638,
+     "frames": 202
+    },
+    {
+     "role": "breath",
+     "start": 21840,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Мягкий знак! В конце слова «уголь» он показывает, что последний звук мягкий. Сам знак не звучит. Повтори: мягкий знак!",
+     "clip": "letter_30_reveal",
+     "start": 21850,
+     "frames": 299
+    },
+    {
+     "role": "answer",
+     "seconds": 4.5,
+     "start": 22149,
+     "frames": 135
+    },
+    {
+     "role": "together",
+     "speech": "Мягкий знак! Угол — уголь.",
+     "clip": "letter_30_together",
+     "start": 22284,
+     "frames": 91
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 22375,
+     "frames": 33
+    }
+   ],
+   "letter": "Ь",
+   "name": "мягкий знак",
+   "pair": "Ь ь",
+   "object": "Мягкий знак",
+   "word": "УГОЛЬ",
+   "highlight": 4,
+   "contrast": "УГОЛ",
+   "games": [
+    "repeat"
+   ],
+   "start": 21603,
+   "lightsBefore": 29,
+   "frames": 805,
+   "lightsAfter": 30,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_31",
+   "place": 9,
+   "title": "Э — Эхо",
+   "direction": "Оставаясь у светлого входа в грот, Бублик складывает лапы рупором. От скал расходятся мягкие световые колечки. В ответ слышна более тихая копия первого зова, а не второй персонаж.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 22408,
+     "frames": 35
+    },
+    {
+     "role": "ask",
+     "speech": "Ау! Кто это мне отвечает?",
+     "clip": "letter_31_ask",
+     "start": 22443,
+     "frames": 66
+    },
+    {
+     "role": "guess",
+     "seconds": 4.0,
+     "start": 22509,
+     "frames": 120
+    },
+    {
+     "role": "discovery",
+     "speech": "Нам ответило эхо. Горы вернули мой голос!",
+     "clip": "letter_31_discovery",
+     "start": 22629,
+     "frames": 125
+    },
+    {
+     "role": "breath",
+     "start": 22754,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Э! Слово «эхо» начинается с буквы «э». Теперь твоя очередь. Скажи: «э»!",
+     "clip": "letter_31_reveal",
+     "start": 22764,
+     "frames": 193
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 22957,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Э — эхо!",
+     "clip": "letter_31_together",
+     "start": 23065,
+     "frames": 44
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 23109,
+     "frames": 33
+    }
+   ],
+   "letter": "Э",
+   "name": "э",
+   "pair": "Э э",
+   "object": "Эхо",
+   "word": "ЭХО",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "guess",
+    "repeat"
+   ],
+   "start": 22408,
+   "lightsBefore": 30,
+   "frames": 734,
+   "lightsAfter": 31,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "return",
+   "place": 9,
+   "title": "Обратно к яблоне",
+   "direction": "Бублик садится в стоящую корзину. Шар взлетает. Мягкая панорама с гор на знакомую тропку. Шар опускается под яблоней, корзина легко касается травы.",
+   "beats": [
+    {
+     "role": "board",
+     "speech": "Ещё два огонька! Полетим домой. Там уже ждут друзья!",
+     "clip": "return_board",
+     "start": 23142,
+     "frames": 134
+    },
+    {
+     "role": "rise",
+     "seconds": 2.7,
+     "start": 23276,
+     "frames": 81
+    },
+    {
+     "role": "pan",
+     "seconds": 3.2,
+     "start": 23357,
+     "frames": 96
+    },
+    {
+     "role": "settle",
+     "seconds": 2.1,
+     "start": 23453,
+     "frames": 63
+    }
+   ],
+   "start": 23142,
+   "lightsBefore": 31,
+   "frames": 374,
+   "lightsAfter": 31
+  },
+  {
+   "key": "letter_32",
+   "place": 10,
+   "title": "Ю — Юла",
+   "direction": "На деревянном столе котик запускает пёструю юлу. Полоски плавно сливаются при вращении, юла замедляется и чуть наклоняется. Бублик ведёт лапой по кругу.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 23516,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Что за чудо на столе? Юла! Как весело она кружится!",
+     "clip": "letter_32_discovery",
+     "start": 23551,
+     "frames": 146
+    },
+    {
+     "role": "breath",
+     "start": 23697,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Ю! Это первая буква слова «юла». Как она называется? Повтори: ю!",
+     "clip": "letter_32_reveal",
+     "start": 23707,
+     "frames": 183
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 23890,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Ещё раз: ю — юла!",
+     "clip": "letter_32_together",
+     "start": 23998,
+     "frames": 79
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 24077,
+     "frames": 33
+    }
+   ],
+   "letter": "Ю",
+   "name": "ю",
+   "pair": "Ю ю",
+   "object": "Юла",
+   "word": "ЮЛА",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 23516,
+   "lightsBefore": 31,
+   "frames": 594,
+   "lightsAfter": 32,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "letter_33",
+   "place": 10,
+   "title": "Я — Яблоко",
+   "direction": "Румяное яблоко качается на ветке знакомой яблони и мягко падает Бублику в лапки. В кожице отражается последний огонёк. Звери выглядывают из травы.",
+   "beats": [
+    {
+     "role": "approach",
+     "seconds": 1.15,
+     "start": 24110,
+     "frames": 35
+    },
+    {
+     "role": "discovery",
+     "speech": "Поймал! Это яблоко. Оно выросло на нашей яблоне!",
+     "clip": "letter_33_discovery",
+     "start": 24145,
+     "frames": 131
+    },
+    {
+     "role": "breath",
+     "start": 24276,
+     "frames": 10
+    },
+    {
+     "role": "reveal",
+     "speech": "Я! Это первая буква слова «яблоко» и последняя буква алфавита. Повтори за мной: я!",
+     "clip": "letter_33_reveal",
+     "start": 24286,
+     "frames": 225
+    },
+    {
+     "role": "answer",
+     "seconds": 3.6,
+     "start": 24511,
+     "frames": 108
+    },
+    {
+     "role": "together",
+     "speech": "Я — яблоко. Все огоньки нашлись!",
+     "clip": "letter_33_together",
+     "start": 24619,
+     "frames": 102
+    },
+    {
+     "role": "spark",
+     "seconds": 1.1,
+     "start": 24721,
+     "frames": 33
+    }
+   ],
+   "letter": "Я",
+   "name": "я",
+   "pair": "Я я",
+   "object": "Яблоко",
+   "word": "ЯБЛОКО",
+   "highlight": 0,
+   "contrast": null,
+   "games": [
+    "repeat"
+   ],
+   "start": 24110,
+   "lightsBefore": 32,
+   "frames": 644,
+   "lightsAfter": 33,
+   "revealOffset": 0.08
+  },
+  {
+   "key": "celebrate",
+   "place": 10,
+   "title": "Тридцать три огонька",
+   "direction": "Камера описывает мягкую дугу. Гирлянда загорается от первого фонарика до последнего. Все встреченные животные собираются на поляне, машут или кивают. Бублик приглашает зрителя помахать. Завершить на общем плане яблони, не уходить в чёрный.",
+   "beats": [
+    {
+     "role": "light",
+     "seconds": 4.4,
+     "start": 24754,
+     "frames": 132
+    },
+    {
+     "role": "cheer",
+     "speech": "Ура! Горят все тридцать три фонарика! По одному на каждую букву русского алфавита.",
+     "clip": "celebrate_cheer",
+     "start": 24886,
+     "frames": 195
+    },
+    {
+     "role": "breath",
+     "start": 25081,
+     "frames": 10
+    },
+    {
+     "role": "ask",
+     "speech": "Какая встреча тебе запомнилась больше всего? Расскажи мне!",
+     "clip": "celebrate_ask",
+     "start": 25091,
+     "frames": 113
+    },
+    {
+     "role": "guess",
+     "seconds": 4.8,
+     "start": 25204,
+     "frames": 144
+    },
+    {
+     "role": "smile",
+     "speech": "Спасибо за прогулку! Вместе мы прошли весь алфавит, от «а» до «я»!",
+     "clip": "celebrate_smile",
+     "start": 25348,
+     "frames": 165
+    },
+    {
+     "role": "breath",
+     "start": 25513,
+     "frames": 10
+    },
+    {
+     "role": "wave",
+     "speech": "Наши друзья машут тебе. Помаши им в ответ! До новой встречи!",
+     "clip": "celebrate_wave",
+     "start": 25523,
+     "frames": 130
+    },
+    {
+     "role": "goodbye",
+     "seconds": 6.2,
+     "start": 25653,
+     "frames": 186
+    }
+   ],
+   "start": 24754,
+   "lightsBefore": 33,
+   "frames": 1085,
+   "lightsAfter": 33
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+color = "sky"
+route = "/bublik-forest/download"
+route_auth = "space"
+route_type = "api"
+title = "Алфавит с Бубликом — фильм и исходники"
+output = true
+timeout = 300
